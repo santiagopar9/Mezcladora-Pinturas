@@ -1,0 +1,50 @@
+=== 1. interferencias (mm3 > 0.01) ===
+pares con interferencia: 0 (pares con cajas cruzadas revisados: 266 de 2628)
+
+=== 2. movimiento ===
+  rueda + aspa engranada, 13 posiciones en 3 pasos de alveolo: rueda-carcasa 0.000, rueda-tapa 0.000, rueda-boca 0.000, aspa-carcasa 0.000, aspa-tapa 0.000, aspa-boca 0.000, rueda-aspa 0.000, engrane-pinon 0.000, engrane-carcasa 0.000
+  bandera CERRADA: con la boca 0.000 | con la fila de pepitas 15.459 (corta la fila)
+  bandera ABIERTA 60: con la boca 0.000 | con la fila de pepitas 0.000 (fila libre)
+  servo invertido contra la boca: 0.000 | contra el tubo: 0.000
+  cuerno + bandera girados 0: contra la boca 0.000
+  cuerno + bandera girados 60: contra la boca 0.000
+  mezclador girando (0-120 grados) contra vaso y soporte: 0.000
+
+=== 3. funcionales con la pepita D4.05 ===
+  alveolo en boca   (theta   90.0): pepita contra rueda 0.000, carcasa 0.000, tapa 0.000, aspa 0.000
+  alveolo en aspa   (theta   73.6): pepita contra rueda 0.000, carcasa 0.000, tapa 0.000, aspa 0.000
+  alveolo en IR     (theta    3.6): pepita contra rueda 0.000, carcasa 0.000, tapa 0.000, aspa 0.000
+  alveolo en salida (theta  -90.0): pepita contra rueda 0.000, carcasa 0.000, tapa 0.000, aspa 0.000
+  fila de pepitas (D4.05) desde el canto hasta el embudo, bandera abierta: solape 0.000 -> libre
+  pepita de precarga bajo la bandera cerrada: contra la bandera 0.000 (luz 0.55 mm hasta la bandera)
+  la bandera levanta la 2a pepita 1.75 mm al cerrar (cuña de 2 mm en la punta)
+  caida desde el alveolo de salida hasta el canal: solape 0.000 -> libre
+  pendiente del canal: 36.9 grados (las pepitas ruedan sobre PLA desde ~25)
+  pepita por dentro del canal: solape con el canal 0.082
+  angulo del embudo: 38.9 grados
+  salida del vaso con la compuerta 4 ABIERTA: solape 0.000 -> pasa
+  salida del vaso con la compuerta 4 CERRADA: solape 15.459 -> bloqueada
+  luz aspas del mezclador - pared del vaso: 1.5 mm (0.37 pepitas)
+  capacidad de la fila: 48 pepitas (canto a embudo de carga)
+
+=== 4. medidas ===
+  alto total sobre la base: 595.5 mm (limite 600)
+  P01_rueda               100.0 x   14.5 x   99.9  vol    35257 mm3  cabe en 220x220x250
+  P02_carcasa_trasera     106.0 x   14.8 x  117.4  vol    37495 mm3  cabe en 220x220x250
+  P03_tapa_delantera      106.0 x    3.0 x  115.4  vol    27162 mm3  cabe en 220x220x250
+  P04_engrane_rueda        84.0 x    5.0 x   84.0  vol    25985 mm3  cabe en 220x220x250
+  P05_aspa                 38.0 x   24.8 x   38.0  vol     5843 mm3  cabe en 220x220x250
+  P06_boca_compuerta       48.0 x   18.0 x   25.5  vol     8993 mm3  cabe en 220x220x250
+  P07_bandera              26.0 x   10.0 x    1.2  vol      221 mm3  cabe en 220x220x250
+  P08a_tubo_fila            8.9 x    8.9 x   95.0  vol     4078 mm3  cabe en 220x220x250
+  P08b_tubo_fila           20.0 x   20.0 x  107.5  vol     5485 mm3  cabe en 220x220x250
+  P09_torre                52.0 x   26.0 x   67.0  vol    49019 mm3  cabe en 220x220x250
+  P10_soporte_motor        60.0 x   50.0 x   76.2  vol    27452 mm3  cabe en 220x220x250
+  P11_canal                16.0 x   58.7 x   40.6  vol     1824 mm3  cabe en 220x220x250
+  P12_embudo              121.1 x  129.0 x   83.0  vol    21835 mm3  cabe en 220x220x250
+  P13_vaso                 64.0 x   64.0 x   64.0  vol    35773 mm3  cabe en 220x220x250
+  P14_mezclador            43.8 x   50.6 x   27.5  vol     4023 mm3  cabe en 220x220x250
+  P15_soporte_vaso         82.0 x   77.5 x  138.0  vol    49718 mm3  cabe en 220x220x250
+  P16_compuerta_vaso       20.0 x   43.0 x   25.6  vol     6973 mm3  cabe en 220x220x250
+  P17_cuna_motor           28.0 x   73.0 x  111.5  vol    69079 mm3  cabe en 220x220x250
+  P18_escuadra             25.0 x   20.0 x   30.0  vol     4363 mm3  cabe en 220x220x250

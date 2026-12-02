@@ -1,0 +1,24 @@
+pieza                                            V CQ mm3  V malla mm3 masa PLA g  tipo
+R-01_rueda                                        38134.6      38134.1      47.29  impresa
+R-04_aspa                                          1533.8       1533.8       1.90  impresa
+R-02_carcasa                                      50262.1      50247.7      62.32  impresa
+R-03_tapa                                         23509.1      23500.3      29.15  impresa
+R-05_tolva                                        10188.4      10193.3      12.63  impresa
+R-06_compuerta                                     1128.0       1128.0       1.40  impresa
+R-07_tubo                                          2111.2       2110.3       2.62  impresa
+G-01_sensor                                        1031.1       1030.7       1.28  impresa
+J-01_brazo                                          459.6        459.5       0.57  impresa
+M-01_nema17                                       72738.6      72738.3      90.20  comprada (envolvente)
+M-02_sg90                                          6915.0       6914.9       8.57  comprada (envolvente)
+M-03_motor_tt                                     27230.2      27230.2      33.77  comprada (envolvente)
+C-01_vaso_mezcla                                   8862.4       8858.8      10.99  impresa
+D-01_mezclador                                     3832.6       3832.2       4.75  impresa
+I-01_barra_compuerta                               4046.0       4046.1       5.02  impresa
+H-01_cubierta_inferior                            14101.3      14101.4      17.49  impresa
+H-02_ducto                                         2428.5       2427.5       3.01  impresa
+B-01_base                                        119996.1     119994.5     148.80  impresa
+P-01_pata                                          2384.1       2383.1       2.96  impresa
+P-02_poste                                         2827.5       2826.3       3.51  impresa
+E-01_embudo                                       45085.8      45076.9      55.91  impresa
+S-01_cubierta_superior                           122602.7     122551.9     152.03  impresa
+V-01_vaso_comercial                               32477.8      32464.3      40.27  comprada (envolvente)

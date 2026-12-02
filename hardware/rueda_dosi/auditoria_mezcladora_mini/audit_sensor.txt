@@ -1,0 +1,9 @@
+sensor: z 156.65..170.65 (bore D5.0, OD 11.0); cono bajo el eje del sensor (r=62.0) z=153.63 -> hueco vertical 3.02 mm
+   r=56.5: cono z=151.40, hueco hasta la cara de abajo del sensor 5.24
+   r=59.5: cono z=152.62, hueco hasta la cara de abajo del sensor 4.03
+   r=62.0: cono z=153.63, hueco hasta la cara de abajo del sensor 3.02
+   r=64.5: cono z=154.64, hueco hasta la cara de abajo del sensor 2.01
+   r=67.5: cono z=155.85, hueco hasta la cara de abajo del sensor 0.80
+R_END (fin del cono) = 81.86
+pepita D4.01: radio minimo alcanzable del centro = 61.20 (el sensor termina en r=56.5) -> ATRAPADA bajo el sensor
+pepita D4.05: radio minimo alcanzable del centro = 61.20 (el sensor termina en r=56.5) -> ATRAPADA bajo el sensor

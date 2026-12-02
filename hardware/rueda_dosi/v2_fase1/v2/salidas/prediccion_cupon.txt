@@ -1,0 +1,18 @@
+A | R_C=38.8 w=4.5 prof=4.50 D=4.01 | cabe=si | carga [-2.50, +2.50] | descarga [-2.00, +2.00] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.5 prof=4.50 D=4.25 | cabe=si | carga [-2.00, +2.00] | descarga [-1.50, +1.50] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.5 prof=4.50 D=4.50 | cabe=NO | carga ninguno | descarga ninguno | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.7 prof=4.60 D=4.01 | cabe=si | carga [-2.50, +2.50] | descarga [-2.00, +2.00] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.7 prof=4.60 D=4.25 | cabe=si | carga [-2.00, +2.00] | descarga [-2.00, +1.50] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.7 prof=4.60 D=4.50 | cabe=NO | carga [-1.50, +1.50] | descarga [-1.50, +1.50] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.9 prof=4.70 D=4.01 | cabe=si | carga [-2.50, +2.50] | descarga [-2.50, +2.00] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.9 prof=4.70 D=4.25 | cabe=si | carga [-2.00, +2.00] | descarga [-2.00, +2.00] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=4.9 prof=4.70 D=4.50 | cabe=si | carga [-2.00, +2.00] | descarga [-1.50, +1.50] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=5.1 prof=4.80 D=4.01 | cabe=si | carga [-2.50, +2.50] | descarga [-2.50, +2.50] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=5.1 prof=4.80 D=4.25 | cabe=si | carga [-2.50, +2.50] | descarga [-2.00, +2.00] | fuga H-C=no | fuera de ventana 0/0
+A | R_C=38.8 w=5.1 prof=4.80 D=4.50 | cabe=si | carga [-2.00, +2.00] | descarga [-1.50, +1.50] | fuga H-C=no | fuera de ventana 0/0
+B | R_C=40.2 w=4.9 prof=4.60 D=4.01 | cabe=si | carga [-2.50, +2.50] | descarga [-2.00, +2.50] | fuga H-C=no | fuera de ventana 0/0
+B | R_C=40.2 w=4.9 prof=4.60 D=4.25 | cabe=si | carga [-2.50, +2.00] | descarga [-2.00, +2.00] | fuga H-C=no | fuera de ventana 0/0
+B | R_C=40.2 w=4.9 prof=4.60 D=4.50 | cabe=si | carga [-2.00, +2.00] | descarga [-1.50, +1.50] | fuga H-C=no | fuera de ventana 0/0
+B | R_C=40.2 w=5.1 prof=4.70 D=4.01 | cabe=si | carga [-3.00, +2.50] | descarga [-2.50, +2.50] | fuga H-C=no | fuera de ventana 0/0
+B | R_C=40.2 w=5.1 prof=4.70 D=4.25 | cabe=si | carga [-2.50, +2.50] | descarga [-2.00, +2.00] | fuga H-C=no | fuera de ventana 0/0
+B | R_C=40.2 w=5.1 prof=4.70 D=4.50 | cabe=si | carga [-2.00, +2.00] | descarga [-1.50, +1.50] | fuga H-C=no | fuera de ventana 0/0

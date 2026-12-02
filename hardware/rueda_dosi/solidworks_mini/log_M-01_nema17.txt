@@ -1,0 +1,5 @@
+op 01 bloque eje y [-56.00,-16.00]: OK (dV real 71571.60 esperado 71571.60 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 02 bloque eje y [-16.00,-14.00]: OK (dV real 760.27 esperado 760.27 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 03 bloque eje y [-16.00,8.00]: OK (dV real 406.78 esperado 406.78 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\M-01_nema17.SLDPRT (codigo 0)
+VOL SW 72738.64 CQ 72738.64 malla 72738.33

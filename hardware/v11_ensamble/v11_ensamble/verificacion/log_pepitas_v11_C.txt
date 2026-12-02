@@ -1,0 +1,1 @@
+ok 12345 pruebas 0 choques 0.125 ['C_colB_dz1.0_e-1.0_lat-1.0', 'canaleta_B', [-36.8, -97.8, 4.5]]

@@ -1,0 +1,13 @@
+SolidWorks conectado, version 33.5.0
+op 01 bloque eje z [-6.80,16.00]: OK (dV real 6128.64 esperado 6128.64 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 02 bloque eje z [-2.50,0.00]: OK (dV real 282.00 esperado 282.00 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 03 bloque eje z [-10.80,-6.80]: OK (dV real 437.44 esperado 437.44 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 04 bloque eje z [-14.50,-10.80]: OK (dV real 66.95 esperado 66.95 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 6915.0 mm3 | CadQuery (B-rep) 6915.0 | malla (teorema de la divergencia) 6914.9
+diferencia SW-CQ: 0.000 %   masa PLA 8.57 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+eje EJE: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\M-02_sg90.SLDPRT (codigo 0)
+
+FIN

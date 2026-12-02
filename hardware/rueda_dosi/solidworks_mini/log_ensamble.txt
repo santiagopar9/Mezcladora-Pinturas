@@ -1,0 +1,41 @@
+configuraciones: ['Predeterminado']
+insertados 53 de 53 componentes en 103 s
+colocacion verificada (transformacion leida = esperada): 53 de 53
+fijados 38 componentes estaticos
+Ang_rueda_0: OK (eje (0, False), axial (0, False), angulo (0.0, 0, False))
+Ang_aspa_0: OK (eje (0, False), axial (0, False), angulo (0.0, 0, False))
+Dist_compuerta_0: OK (0, False)
+Ang_J_0: OK (eje (0, False), axial (0, False), angulo (153.256316049597, 0, False))
+Ang_rueda_1: OK (eje (0, False), axial (0, False), angulo (0.0, 0, False))
+Ang_aspa_1: OK (eje (0, False), axial (0, False), angulo (0.0, 0, False))
+Dist_compuerta_1: OK (0, False)
+Ang_J_1: OK (eje (0, False), axial (0, False), angulo (153.256316049597, 0, False))
+Ang_rueda_2: OK (eje (0, False), axial (0, False), angulo (0.0, 0, False))
+Ang_aspa_2: OK (eje (0, False), axial (0, False), angulo (0.0, 0, False))
+Dist_compuerta_2: OK (0, False)
+Ang_J_2: OK (eje (0, False), axial (0, False), angulo (153.256316049597, 0, False))
+Ang_mezclador: OK (eje (0, False), axial (0, True), angulo (0.0, 0, False))
+Dist_barra: OK (0, False)
+Ang_J_barra: OK (eje (0, False), axial (0, False), angulo (69.51268488527734, 1, True))
+calibracion Ang_rueda_0: OK (signo 1)
+calibracion Ang_aspa_0: OK (signo 1)
+calibracion Dist_compuerta_0: OK (signo 1)
+calibracion Ang_J_0: OK (signo 1)
+  diag Ang_rueda_1 s=1 dim=0.104720 | ini [-0.86603, 0.0, 0.5, 0.0, 1.0, 0.0, -0.5, 0.0, -0.86603, -0.05369, 0.2179, 0.031] | esp [-0.86128, -0.10453, 0.49726, -0.09052, 0.99452, 0.05226, -0.5, 0.0, -0.86603, -0.05369, 0.2179, 0.031] | act [-0.86128, 0.10453, 0.49726, 0.09052, 0.99452, -0.05226, -0.5, -0.0, -0.86603, -0.05369, 0.2179, 0.031]
+calibracion Ang_rueda_1: OK (signo -1)
+  diag Ang_aspa_1 s=1 dim=0.104720 | ini [-0.86603, 0.0, 0.5, 0.0, 1.0, 0.0, -0.5, 0.0, -0.86603, -0.06637, 0.25812, 0.03832] | esp [-0.86128, -0.10453, 0.49726, -0.09052, 0.99452, 0.05226, -0.5, 0.0, -0.86603, -0.06637, 0.25812, 0.03832] | act [-0.86128, 0.10453, 0.49726, 0.09052, 0.99452, -0.05226, -0.5, -0.0, -0.86603, -0.06637, 0.25812, 0.03832]
+calibracion Ang_aspa_1: OK (signo -1)
+calibracion Dist_compuerta_1: OK (signo 1)
+calibracion Ang_J_1: OK (signo 1)
+calibracion Ang_rueda_2: OK (signo 1)
+calibracion Ang_aspa_2: OK (signo 1)
+calibracion Dist_compuerta_2: OK (signo 1)
+calibracion Ang_J_2: OK (signo 1)
+calibracion Ang_mezclador: OK (signo 1)
+calibracion Dist_barra: OK (signo 1)
+calibracion Ang_J_barra: OK (signo 1)
+moviles con union verificada: 15 de 15 ; por transformacion directa: []
+coloreados 18 componentes
+ensamble guardado en C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\Mezcladora.SLDASM (codigo 0)
+receta (50 % R, 30 % G, 20 % B) -> pepitas R,G,B = (25, 15, 10)
+animacion terminada

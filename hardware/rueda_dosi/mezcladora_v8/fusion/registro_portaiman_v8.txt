@@ -1,0 +1,6 @@
+cuerpos: 1  caras: 6
+volumen = 378.07 mm3 (esperado 378.06: calculo analitico y CadQuery con IMAN_D=8)
+caja (mm): x 13.00  y 13.00  z 4.20
+IMAN_D=10 IMAN_T=3.4 -> volumen 280.33 mm3, regeneracion correcta
+IMAN_D=5 IMAN_T=2 -> volumen 484.62 mm3, regeneracion correcta
+IMAN_D=8 IMAN_T=3 -> volumen 378.07 mm3, regeneracion correcta

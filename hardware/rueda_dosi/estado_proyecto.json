@@ -1,0 +1,73 @@
+{
+  "proyecto": "Mezcladora de pinturas - rueda dosificadora de pepitas (4.5 mm)",
+  "convencion_holguras": "la holgura se suma al DIAMETRO del alojamiento",
+  "motor_rueda": "28BYJ-48 (el usuario lo tiene en casa; confirmar 5 V o 12 V). El motor DC amarillo 12 V queda para la paleta del mezclador.",
+  "piezas": [
+    {
+      "nombre": "Pieza A - Rueda dosificadora v2 (28BYJ-48)",
+      "estado": "MODELO LISTO (STL/STEP validados en CadQuery); PENDIENTE: confirmar medidas del motor con calibrador, imprimir cupon del cubo y correr script en Fusion",
+      "sustituye_a": "rueda v1 (NEMA 17, 20 celdas, D68) - obsoleta, no imprimir",
+      "archivos_locales": [
+        "rueda_v2/rueda_dosificadora_v2.stl",
+        "rueda_v2/rueda_dosificadora_v2.step",
+        "rueda_v2/cupon_cubo_v2.stl",
+        "rueda_v2/cupon_cubo_v2.step",
+        "rueda_v2/rueda_v2_vista.png",
+        "rueda_fusion_v2/rueda_fusion_v2.py"
+      ],
+      "caja_mm": [
+        41.95,
+        42.0,
+        13.0
+      ],
+      "volumen_mm3": 6621.5,
+      "sistema_coordenadas": "origen en el centro, Z arriba; z=0 cara inferior del disco; celda 0 y muesca en +X; prisionero M3 hacia +Y; planos del eje perpendiculares a Y",
+      "parametros": {
+        "d_pepita": 4.5,
+        "hol_pepita": 0.7,
+        "d_celda": 5.2,
+        "espesor": 5.0,
+        "celdas": 12,
+        "radio_centros": 14.5,
+        "radio_rueda": 21.0,
+        "chaflan": 0.4,
+        "d_eje": 5.0,
+        "planos_eje": 3.0,
+        "hol_press": 0.075,
+        "d_bore": 5.075,
+        "planos_bore": 3.075,
+        "d_hub": 14.0,
+        "h_hub": 8.0,
+        "d_M3_rosca": 2.85,
+        "muesca_ancho": 3.0,
+        "muesca_prof": 1.5
+      },
+      "interfaces_pendientes": {
+        "placa_fija": "orificio de descarga D7 en (14.5, 0); luz rueda-placa 0.5 mm",
+        "tubo_alimentacion": "ID 8, OD 10, centrado en (0, 14.5); luz sobre la rueda 0.5 mm",
+        "motor": "28BYJ-48 por encima de la rueda, cuerpo D28 con centro desplazado 8 mm hacia -Y (lejos del tubo); despeje cuerpo-tubo 3.5 mm; orejas a +-17.5 mm en X",
+        "pasos": "paso completo 2037.886 pasos/vuelta (reduccion 63.68395), 169.824 pasos por celda de 30 grados; usar acumulador fraccionario en el firmware"
+      },
+      "supuestos_sin_medir": [
+        "dimensiones del 28BYJ-48 (D eje 5, planos 3, largo 6, cuerpo D28, desplazamiento 8, orejas 35)",
+        "holgura de celda 0.7 mm (propuesta)",
+        "pepitas por 5 ml (empaque 0.55-0.64)",
+        "5 V o 12 V del motor"
+      ]
+    },
+    {
+      "nombre": "Pieza B - Placa fija con orificio de descarga",
+      "estado": "PENDIENTE (desbloqueada: motor definido)"
+    },
+    {
+      "nombre": "Pieza C - Tubo de alimentacion y rascador",
+      "estado": "PENDIENTE"
+    },
+    {
+      "nombre": "Pieza D - Soporte del motor y patas",
+      "estado": "PENDIENTE (desbloqueada: motor definido)"
+    }
+  ],
+  "ensamble_fusion": "HECHO: Dosificador_v2_ensamble guardado en Fusion (Default Project); 0 interferencias; caja 64x64x310 mm",
+  "piezas_B_C1_C2_D": "HECHAS (ensamble_v2/*.stl); sin imprimir"
+}

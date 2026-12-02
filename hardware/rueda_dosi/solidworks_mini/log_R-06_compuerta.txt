@@ -1,0 +1,7 @@
+op 01 bloque eje z [39.00,40.50]: OK (dV real 624.81 esperado 624.81 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 bloque eje z [40.50,46.75]: OK (dV real 270.00 esperado 270.00 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 03 bloque eje z [43.25,46.75]: OK (dV real 302.40 esperado 302.40 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 04 corte eje z [42.25,47.75]: OK (dV real -60.90 esperado -60.90) variante s=(1, 1) dir=True fl=False args=27
+op 05 corte eje x [-8.00,5.80]: OK (dV real -8.35 esperado -8.35) variante s=(1, 1) dir=True fl=True args=27
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-06_compuerta.SLDPRT (codigo 0)
+VOL SW 1127.96 CQ 1127.96 malla 1127.96

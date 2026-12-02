@@ -1,0 +1,34 @@
+R_C=36.000 R_W=38.250 A_ALV=4.50 R_ARO_I=38.750 R_ARO_E=42.750 Z_P=27 DIST_P=42.800 R_ASPA=4.250 PX=14.638 PZ=40.219
+engrane rueda: r=32.00 ra=32.80 rf=31.00
+compuerta z 39.000..40.500 ; fondo alveolo r=33.750 ; tope pepita asentada r=38.025
+  pared entre alveolos a r=36.00: 1.149 mm
+  pared entre alveolos a r=37.00: 1.306 mm
+  pared entre alveolos a r=38.25: 1.502 mm
+== pepita D4.01
+   alveolo a 0 grados, centro r=36.00, y=  0.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -1.5: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -3.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -4.5: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -6.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -8.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y=-10.0: LIBRE
+   vacio detras de la rueda ang   0, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang  45, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 180, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 225, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 270, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 315, r=35.8, y=-8: LIBRE
+== pepita D4.05
+   alveolo a 0 grados, centro r=36.00, y=  0.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -1.5: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -3.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -4.5: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -6.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y= -8.0: LIBRE
+   alveolo a 0 grados, centro r=36.00, y=-10.0: choca
+   vacio detras de la rueda ang   0, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang  45, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 180, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 225, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 270, r=35.8, y=-8: LIBRE
+   vacio detras de la rueda ang 315, r=35.8, y=-8: LIBRE

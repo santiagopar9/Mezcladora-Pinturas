@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "Santiago",
+  "description": { "": "Importa el ensamble v8 de la mezcladora de pinturas" },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

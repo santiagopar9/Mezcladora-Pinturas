@@ -1,0 +1,13 @@
+sketch activo tras cerrar: None
+select 0 True
+FeatureExtrusion2 modo 0 -> None
+select 0 True
+FeatureExtrusion3 modo 0 -> None
+select 1 True
+FeatureExtrusion2 modo 1 -> None
+select 1 True
+FeatureExtrusion3 modo 1 -> None
+select True
+base2 -> None
+vol 0.0
+FIN

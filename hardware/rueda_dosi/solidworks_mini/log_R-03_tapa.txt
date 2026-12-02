@@ -1,0 +1,7 @@
+op 01 bloque eje y [3.50,7.50]: OK (dV real 22965.83 esperado 22965.83 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=True args=23
+op 02 bloque eje y [3.50,7.50]: OK (dV real 1171.90 esperado 1171.90 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=True args=23
+op 03 corte eje y [2.50,8.50]: OK (dV real -346.33 esperado -346.33) variante s=(1, 1) dir=False fl=True args=27
+op 04 corte eje y [2.50,8.50]: OK (dV real -193.02 esperado -193.02) variante s=(1, 1) dir=False fl=True args=27
+op 05 corte eje x [-7.30,5.10]: OK (dV real -89.28 esperado -89.28) variante s=(1, 1) dir=True fl=True args=27
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-03_tapa.SLDPRT (codigo 0)
+VOL SW 23509.10 CQ 23509.10 malla 23500.32

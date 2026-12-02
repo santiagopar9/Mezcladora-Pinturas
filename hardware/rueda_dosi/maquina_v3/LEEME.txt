@@ -1,0 +1,36 @@
+MEZCLADORA DE PEPITAS v3 - Práctica 6 (Digitales y Laboratorio, UMNG 2026-II)
+=========================================================================
+
+Qué hay en esta carpeta
+-----------------------
+manual_armado_mezcladora_v3.pdf   Manual: comprobaciones previas, piezas, 14 pasos de armado, conexiones,
+                                  puesta en marcha y qué se verificó.
+ensamble_v3.html                  Visor 3D del ensamble paso a paso (abrir con el navegador; necesita internet
+                                  para cargar three.js).
+impresion_3d/                     STL de todas las piezas, ya orientados para imprimir.
+                                  K_tira_prueba.stl se imprime PRIMERO (bolsillos 4.2-4.6 y tubos 4.8-5.2).
+cad/maquina_v3.step               Ensamble completo (37 cuerpos) para abrir en Fusion o SolidWorks.
+cad/maquina_v3.py                 Fuente paramétrica (CadQuery). Cambie aquí D_BOLSILLO, D_FILA, Z_EJE, etc.
+cad/verificar_v3.py, reporte_v3.txt   Verificación: interferencias, barridos y pruebas con la pepita.
+firmware/dosificador_esp32/       Sketch de Arduino (.ino) + mezcladora_core.h (FSM de Moore).
+firmware/test_host/               Pruebas de la FSM en el computador (g++ -std=c++17 test_core.cpp).
+simulacion/                       Simulaciones físicas (MuJoCo) de la corredera y del vaciado, con resultados.
+
+Para Fusion: ejecute rueda_fusion\rueda_fusion.py (Shift+S > Scripts). Importa cad\maquina_v3.step;
+guarde con Ctrl+S como Maquina_v3_completa.
+
+Cambio importante frente a la v2
+--------------------------------
+La tolva ancha (D12) dejaba ciclos vacíos: en la simulación, las pepitas formaban una "jaula" sobre el
+bolsillo y hubo hasta 10 ciclos seguidos sin pepita. La v3 alimenta cada corredera con un tubo de UNA sola
+fila (D5.0): la pepita de abajo siempre queda centrada sobre el bolsillo. En 8 simulaciones (fricción 0.3 a
+0.6, bolsillo 4.3 a 4.7, tubo 4.8 a 5.2) salieron 54 de 54 pepitas, sin ciclos vacíos y sin dobles.
+Costo: la máquina pasa de 27 a 42 cm de alto (límite 60 cm).
+
+Supuestos que hay que medir antes de imprimir
+---------------------------------------------
+- Forma de la pepita (se supuso esfera de 4.05 mm).
+- SG90: altura del eje (14.5 mm sobre la cara inferior de las orejas) y posición del eje (5.9 mm del extremo).
+- Motor DC amarillo: 65 x 18.5 x 22.5 mm, eje 5.4 con planos de 3.7.
+- Vaso final: D70 x 90 mm.
+- Placa: Heltec WiFi LoRa 32 V3 (si es V2, PLACA_V3 = 0 en el .ino).

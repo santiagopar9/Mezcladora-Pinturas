@@ -1,0 +1,19 @@
+titulo Pieza1 tipo 1
+FirstFeature OK CDispatch
+FeatureManager OK CDispatch
+Extension OK CDispatch
+SketchManager OK CDispatch
+GetFeatureCount OK int
+GetPartBox OK method
+SaveAs3 OK method
+ClearSelection2 OK method
+SelectionManager OK CDispatch
+EditUndo2 OK method
+FirstFeature() fallo (-2147352573, 'No se ha encontrado el miembro.', None, None)
+FirstFeature prop -> <COMObject <unknown>>
+GetFeatures(True) -> <class 'tuple'> 17
+GetFeatures fallo 'str' object is not callable
+GetFeatureCount 17
+FeatureByPositionReverse(0) Origen
+Extension ok CDispatch
+ext fallo (-2147352573, 'No se ha encontrado el miembro.', None, None)

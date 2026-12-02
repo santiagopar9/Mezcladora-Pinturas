@@ -1,0 +1,106 @@
+{
+ "y|add": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": false
+ },
+ "y|add|n": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": false
+ },
+ "y|cut|n": {
+  "s": [
+   1,
+   1
+  ],
+  "d": false,
+  "f": false
+ },
+ "z|cut|z": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": false
+ },
+ "x|add|p": {
+  "s": [
+   1,
+   1
+  ],
+  "d": false,
+  "f": false
+ },
+ "z|add|n": {
+  "s": [
+   1,
+   1
+  ],
+  "d": false,
+  "f": true
+ },
+ "x|cut|n": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": true
+ },
+ "y|add|p": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": true
+ },
+ "y|cut|p": {
+  "s": [
+   1,
+   1
+  ],
+  "d": false,
+  "f": true
+ },
+ "z|add|p": {
+  "s": [
+   1,
+   1
+  ],
+  "d": false,
+  "f": false
+ },
+ "z|cut|p": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": false
+ },
+ "z|add|z": {
+  "s": [
+   1,
+   1
+  ],
+  "d": false,
+  "f": false
+ },
+ "z|cut|n": {
+  "s": [
+   1,
+   1
+  ],
+  "d": true,
+  "f": true
+ }
+}

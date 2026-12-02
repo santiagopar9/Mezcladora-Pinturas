@@ -1,0 +1,1 @@
+ok 711 pruebas 0 choques 0.3 ['A_tolva_colB_dz-1.2', 'carcasa_placa_B', [0.0, 24.2, 2.3]]

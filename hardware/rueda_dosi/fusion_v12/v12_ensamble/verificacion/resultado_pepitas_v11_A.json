@@ -1,0 +1,17 @@
+{
+ "D_pepita": 4.01,
+ "pasos": 711,
+ "choques": [],
+ "min_holgura": 0.3,
+ "min_holgura_en": [
+  "A_tolva_colB_dz-1.2",
+  "carcasa_placa_B",
+  [
+   0.0,
+   24.2,
+   2.3
+  ]
+ ],
+ "r_asiento": 24.175,
+ "z_asiento": 3.505
+}

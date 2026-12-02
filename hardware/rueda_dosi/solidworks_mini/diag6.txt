@@ -1,0 +1,14 @@
+bloque -> <COMObject <unknown>> vol 32000.000000000004 caja [-20.0, -20.0, -10.0, 20.0, 20.0, 10.0]
+corte T0=3 dir=True fo=F -> None args 27 dV 0.0
+   volumen tras deshacer 0.0 features 20
+corte T0=3 dir=True fo=T -> <COMObject <unknown>> args 27 dV 31434.513
+   volumen tras deshacer 0.0 features 21
+corte T0=3 dir=False fo=F -> <COMObject <unknown>> args 27 dV 31434.513
+   volumen tras deshacer 0.0 features 22
+corte T0=3 dir=False fo=T -> None args 27 dV 32000.0
+   volumen tras deshacer 0.0 features 23
+corte T0=0 dir=False prof 0.03 -> <COMObject <unknown>> args 27 dV 31717.257
+   volumen tras deshacer 0.0 features 24
+corte T0=0 dir=True prof 0.03 -> <COMObject <unknown>> args 27 dV 31717.257
+   volumen tras deshacer 0.0 features 25
+FIN

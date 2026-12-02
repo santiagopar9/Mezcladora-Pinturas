@@ -1,0 +1,17 @@
+{
+ "D_pepita": 4.01,
+ "pasos": 12345,
+ "choques": [],
+ "min_holgura": 0.125,
+ "min_holgura_en": [
+  "C_colB_dz1.0_e-1.0_lat-1.0",
+  "canaleta_B",
+  [
+   -36.8,
+   -97.8,
+   4.5
+  ]
+ ],
+ "r_asiento": 24.175,
+ "z_asiento": 3.505
+}

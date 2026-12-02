@@ -1,0 +1,7 @@
+op 01 bloque eje z [-6.80,16.00]: OK (dV real 6128.64 esperado 6128.64 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 02 bloque eje z [-2.50,0.00]: OK (dV real 282.00 esperado 282.00 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 03 bloque eje z [-10.80,-6.80]: OK (dV real 437.44 esperado 437.44 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 04 bloque eje z [-14.50,-10.80]: OK (dV real 66.95 esperado 66.95 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+eje EJE: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\M-02_sg90.SLDPRT (codigo 0)
+VOL SW 6915.03 CQ 6915.03 malla 6914.85

@@ -1,0 +1,11 @@
+SolidWorks conectado, version 33.5.0
+op 01 bloque eje y [-56.00,-16.00]: OK (dV real 71571.60 esperado 71571.60 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 02 bloque eje y [-16.00,-14.00]: OK (dV real 760.27 esperado 760.27 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 03 bloque eje y [-16.00,8.00]: OK (dV real 406.78 esperado 406.78 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 72738.6 mm3 | CadQuery (B-rep) 72738.6 | malla (teorema de la divergencia) 72738.3
+diferencia SW-CQ: -0.000 %   masa PLA 90.20 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\M-01_nema17.SLDPRT (codigo 0)
+
+FIN

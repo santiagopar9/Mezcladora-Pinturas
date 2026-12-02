@@ -1,0 +1,7 @@
+OK       pieza_r_01_rueda.py                           31 s  VOLUMEN SolidWorks 38134.6 mm3 | CadQuery (B-rep) 38134.6 | malla (teorema de la divergencia) 38134.1 | diferencia SW-CQ: -0.000 %   masa PLA 47.29 g (a 1.24 g/cm3)
+OK       pieza_r_04_aspa.py                            20 s  VOLUMEN SolidWorks 1533.8 mm3 | CadQuery (B-rep) 1533.8 | malla (teorema de la divergencia) 1533.8 | diferencia SW-CQ: 0.000 %   masa PLA 1.90 g (a 1.24 g/cm3)
+OK       pieza_r_02_carcasa.py                         52 s  VOLUMEN SolidWorks 50261.2 mm3 | CadQuery (B-rep) 50262.1 | malla (teorema de la divergencia) 50247.7 | diferencia SW-CQ: -0.002 %   masa PLA 62.32 g (a 1.24 g/cm3)
+OK       pieza_j_01_brazo.py                           21 s  VOLUMEN SolidWorks 459.6 mm3 | CadQuery (B-rep) 459.6 | malla (teorema de la divergencia) 459.5 | diferencia SW-CQ: -0.000 %   masa PLA 0.57 g (a 1.24 g/cm3)
+OK       pieza_m_02_sg90.py                            18 s  VOLUMEN SolidWorks 6915.0 mm3 | CadQuery (B-rep) 6915.0 | malla (teorema de la divergencia) 6914.9 | diferencia SW-CQ: 0.000 %   masa PLA 8.57 g (a 1.24 g/cm3)
+OK       pieza_m_03_motor_tt.py                        13 s  VOLUMEN SolidWorks 27230.2 mm3 | CadQuery (B-rep) 27230.2 | malla (teorema de la divergencia) 27230.2 | diferencia SW-CQ: -0.000 %   masa PLA 33.77 g (a 1.24 g/cm3)
+OK       pieza_d_01_mezclador.py                       16 s  VOLUMEN SolidWorks 3832.6 mm3 | CadQuery (B-rep) 3832.6 | malla (teorema de la divergencia) 3832.2 | diferencia SW-CQ: -0.000 %   masa PLA 4.75 g (a 1.24 g/cm3)

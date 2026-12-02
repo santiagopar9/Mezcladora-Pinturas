@@ -1,0 +1,8 @@
+op 01 bloque eje z [0.00,5.00]: OK (dV real 15262.00 esperado 15262.00 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [-1.00,6.00]: OK (dV real -1413.60 esperado -1413.60) variante s=(1, 1) dir=True fl=True args=27
+op 03 corte eje z [-1.00,6.00]: OK (dV real -25.45 esperado -25.45) variante s=(1, 1) dir=True fl=True args=27
+op 04 corte eje z [-1.00,6.00]: OK (dV real -365.19 esperado -365.19) variante s=(1, 1) dir=True fl=True args=27
+op 05 bloque eje z [5.00,10.50]: OK (dV real 321.75 esperado 321.75 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 06 bloque eje z [5.00,10.50]: OK (dV real 321.75 esperado 321.75 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\H-01_cubierta_inferior.SLDPRT (codigo 0)
+VOL SW 14101.26 CQ 14101.26 malla 14101.40

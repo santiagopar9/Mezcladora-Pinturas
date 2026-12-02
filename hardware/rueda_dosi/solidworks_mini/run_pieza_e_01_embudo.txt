@@ -1,0 +1,9 @@
+SolidWorks conectado, version 33.5.0
+op 01 revolucion bloque: OK (dV real 45085.84 esperado 45085.84 | caja dif max 0.00 mm) args=20
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 45085.8 mm3 | CadQuery (B-rep) 45085.8 | malla (teorema de la divergencia) 45076.9
+diferencia SW-CQ: 0.000 %   masa PLA 55.91 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\E-01_embudo.SLDPRT (codigo 0)
+
+FIN

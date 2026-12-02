@@ -1,0 +1,37 @@
+MEZCLADORA DE PEPITAS v4 - 3 RUEDAS DOSIFICADORAS (Practica 6, Digitales y Laboratorio, UMNG 2026-II)
+====================================================================================================
+
+Fusion: ejecute rueda_dosi\rueda_fusion\rueda_fusion.py (Shift+S > Scripts). Importa cad\maquina_v4.step
+(73 cuerpos), pone la maquina de pie y la deja en vista isometrica. Guarde con Ctrl+S.
+
+Carpetas
+--------
+impresion_3d\     19 piezas impresas (STL ya orientados). Cantidades en el nombre (_x3 = imprimir 3).
+laminas_corte\    L1 base MDF 9 mm, L2 cubierta media 6 mm (MDF o acrilico), L3 placa superior acrilico 3 mm
+                  (340 x 340 mm, DXF para corte laser o caladora, con todos los agujeros).
+cad\              maquina_v4.step (ensamble), maquina_v4.py (fuente parametrica), verificar_v4.py y reporte_v4.txt.
+lista_de_piezas_impresas.txt
+
+Como funciona cada color
+------------------------
+1. Tubo de una sola fila (D5, hasta 48 pepitas) sobre la rueda.
+2. Compuerta: el servo (invertido) mete una bandera de 1.2 mm entre la pepita de abajo y la siguiente.
+   Bajo la bandera cabe UNA sola pepita (precarga). Escape: por cada alveolo que se debe llenar la
+   compuerta abre y cierra una vez; despues de la ultima, la precarga queda lista para el lote siguiente.
+3. Rueda D100 con 50 alveolos en U de 4.5 mm (7.2 grados = 4 pasos del NEMA 17). El aspa enrasadora,
+   movida por engranes 82/36 desde el mismo eje, barre 0.3 mm sobre el canto: devuelve la pepita que sobre.
+4. Sensor IR (LED + fototransistor en las tapas) en theta 3.6: en cada parada hay un alveolo frente al haz.
+5. Salida abajo (theta -90): la pepita cae por la cubierta media a un canal de 37 grados y al embudo.
+Mezcla: vaso D60 con aspas R28.5 (luz 1.5 mm) en el motor DC; servo 4 con la misma bandera en la salida
+pegada a la pared; vaciado con el motor lento; manguera de silicona D8 x D10 al frasco.
+
+Compras
+-------
+3 NEMA 17 + 3 drivers A4988/DRV8825, 3 acoples 5-5 mm, 3 ejes D5 x 90 mm (con plano), 6 rodamientos 625ZZ,
+4 SG90, motor DC amarillo, 3 LED IR 3 mm + 3 fototransistores 3 mm, 4 perfiles 2020 x 520 mm,
+manguera de silicona D8 x D10 (40 cm), frasco D60 x 70, tornilleria M3 x 10, M2.5 x 8, M2 (SG90), prisioneros M3.
+
+Supuestos por medir antes de imprimir
+-------------------------------------
+Pepita esferica de 4.05 mm; SG90 (eje 14.5 mm sobre las orejas, torre D11.8); motor DC 65 x 18.5 x 22.5;
+frasco D60 x 70. El firmware de la v3 (correderas) NO sirve tal cual: falta adaptarlo a pasos + escape.

@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "id": "8c2f6a14-5d3b-4e07-9a61-b7e0d4c3f512",
+    "author": "santiagopar9",
+    "description": {
+        "": "Pieza A v2: rueda dosificadora de pepitas 4.5 mm para motor 28BYJ-48"
+    },
+    "version": "2.0.0",
+    "runOnStartup": false,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

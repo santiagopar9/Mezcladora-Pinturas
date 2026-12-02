@@ -1,0 +1,15 @@
+STL de la mezcladora de pinturas - ensamble v12 (modelo CadQuery/OCC, unidades mm)
+
+00_impresion_orientados  20 piezas distintas, ya giradas para imprimir en PLA (ver piezas_impresas_v12.csv
+                         para cantidad por pieza, giro, tamano de cama y voladizos).
+01_impresas              Piezas impresas en PLA, pero EN SU POSE DE ENSAMBLE (una por instancia: R, G, B).
+02_comprados_referencia  Vaso final de recogida (referencia), motor 28BYJ-48, SG90, motor RB04M022, sensor KY-003, imanes, pasador: solo para
+                         visualizar y revisar interferencias; NO se imprimen.
+03_electronica_referencia ESP32, puente H, ULN2003, regulador: volumenes de referencia.
+
+Para ver todo el ensamble junto: importar a un visor (Fusion: Insertar > Insertar malla) los STL de 01, 02 y 03;
+todos comparten el mismo origen.
+Pendiente de validar fisicamente: holguras de impresion, medidas reales del KY-003 (ancho ~21 mm, placa ~30 mm,
+largo total ~40 mm segun tu estimacion; confirmar con calibrador).
+
+04_hojas_base_corte    Base (MDF/acrilico 6 mm) y cubierta inferior (3 mm): hojas para corte, no se imprimen.

@@ -1,0 +1,9 @@
+op 01 bloque eje y [-3.00,3.00]: OK (dV real 27578.08 esperado 27578.08 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 02 corte eje y [-6.00,6.00]: OK (dV real -4266.01 esperado -4266.01) variante s=(1, 1) dir=False fl=False args=27
+op 03 bloque eje y [-7.50,-3.00]: OK (dV real 14324.73 esperado 14324.73 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 04 bloque eje y [-11.50,-7.50]: OK (dV real 804.25 esperado 804.25 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 05 corte eje y [-12.00,4.00]: OK (dV real -279.40 esperado -279.40) variante s=(1, 1) dir=False fl=False args=27
+op 06 corte eje z [0.00,9.00]: OK (dV real -27.06 esperado -27.05) variante s=(1, 1) dir=True fl=False args=27
+eje EJE: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-01_rueda.SLDPRT (codigo 0)
+VOL SW 38134.59 CQ 38134.60 malla 38134.07

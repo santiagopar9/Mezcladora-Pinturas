@@ -1,0 +1,11 @@
+SolidWorks conectado, version 33.5.0
+op 01 bloque eje z [0.00,23.00]: OK (dV real 31865.17 esperado 31865.17 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [3.00,24.00]: OK (dV real -22682.30 esperado -22682.30) variante s=(1, 1) dir=True fl=False args=27
+op 03 corte eje z [-1.00,4.00]: OK (dV real -320.44 esperado -320.44) variante s=(1, 1) dir=True fl=True args=27
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 8862.4 mm3 | CadQuery (B-rep) 8862.4 | malla (teorema de la divergencia) 8858.8
+diferencia SW-CQ: 0.000 %   masa PLA 10.99 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\C-01_vaso_mezcla.SLDPRT (codigo 0)
+
+FIN

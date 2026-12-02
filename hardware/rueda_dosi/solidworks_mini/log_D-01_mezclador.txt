@@ -1,0 +1,7 @@
+op 01 bloque eje z [0.00,28.50]: OK (dV real 1432.57 esperado 1432.57 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [-1.00,9.50]: OK (dV real -210.38 esperado -210.38) variante s=(1, 1) dir=True fl=True args=27
+op 03 bloque eje z [12.50,28.50]: OK (dV real 1305.20 esperado 1305.20 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 04 bloque eje z [12.50,28.50]: OK (dV real 1305.20 esperado 1305.20 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+eje EJE: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\D-01_mezclador.SLDPRT (codigo 0)
+VOL SW 3832.59 CQ 3832.59 malla 3832.23

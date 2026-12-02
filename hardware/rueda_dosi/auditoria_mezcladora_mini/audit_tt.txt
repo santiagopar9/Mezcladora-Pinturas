@@ -1,0 +1,22 @@
+TT envolvente CAD: L=65.0 W=18.5 H=22.5, eje a 11.0 del extremo, eje D5.4 planos 3.7 largo 8.5; tapa del motor z=95.5, fondo del vaso z=104.0
+  TT - vaso         distancia minima 2.30 mm
+  TT - base         distancia minima 0.00 mm
+  TT - ducto        distancia minima 1.35 mm
+  TT - deck4        distancia minima 2.05 mm
+  TT - barra        distancia minima 4.35 mm
+  TT - sg90_barra   distancia minima 33.75 mm
+  TT - copa         distancia minima 13.00 mm
+  TT - pata_0       distancia minima 75.20 mm
+  TT - pata_1       distancia minima 75.20 mm
+  TT - pata_2       distancia minima 54.24 mm
+  TT - pata_3       distancia minima 54.24 mm
+  TT - poste_0      distancia minima 75.03 mm
+  TT - poste_1      distancia minima 75.03 mm
+  TT - poste_2      distancia minima 54.00 mm
+  TT - poste_3      distancia minima 54.00 mm
+  mezclador - vaso: 1.00 mm
+  mezclador - embudo: 1.50 mm
+  embudo - vaso: 6.72 mm
+  sensor_0 - embudo: 0.74 mm
+  barra - vaso: 0.50 mm
+  sg90_barra - deck4: 0.00 mm

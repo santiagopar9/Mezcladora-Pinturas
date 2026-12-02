@@ -1,0 +1,10 @@
+{
+ "autodeskProduct": "Fusion",
+ "type": "script",
+ "author": "santiagopar9",
+ "description": {
+  "": "Mezcladora de ruedas: ensamble con uniones y animacion"
+ },
+ "supportedOS": "windows|mac",
+ "editEnabled": true
+}

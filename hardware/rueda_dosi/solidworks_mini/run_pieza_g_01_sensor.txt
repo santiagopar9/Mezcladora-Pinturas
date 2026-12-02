@@ -1,0 +1,12 @@
+SolidWorks conectado, version 33.5.0
+op 01 bloque eje z [-14.00,0.00]: OK (dV real 1330.46 esperado 1330.46 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 02 bloque eje z [0.00,2.00]: OK (dV real 64.34 esperado 64.34 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 03 corte eje z [-15.00,3.00]: OK (dV real -314.16 esperado -314.16) variante s=(1, 1) dir=True fl=True args=27
+op 04 corte eje x [-7.00,7.00]: OK (dV real -49.48 esperado -49.51) variante s=(1, 1) dir=True fl=True args=27
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 1031.2 mm3 | CadQuery (B-rep) 1031.1 | malla (teorema de la divergencia) 1030.7
+diferencia SW-CQ: 0.003 %   masa PLA 1.28 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\G-01_sensor.SLDPRT (codigo 0)
+
+FIN

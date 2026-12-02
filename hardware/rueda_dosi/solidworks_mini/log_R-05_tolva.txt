@@ -1,0 +1,15 @@
+op 01 bloque eje z [32.25,62.25]: OK (dV real 18720.00 esperado 18720.00 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje y [-13.00,8.50]: OK (dV real -5915.43 esperado -5915.43) variante s=(1, 1) dir=False fl=False args=27
+op 03 corte eje y [-13.00,8.50]: OK (dV real -2776.75 esperado -2776.75) variante s=(1, 1) dir=False fl=False args=27
+op 04 corte eje z [54.25,63.25]: OK (dV real -1647.08 esperado -1647.08) variante s=(1, 1) dir=True fl=False args=27
+op 05 corte eje z [52.25,54.75]: OK (dV real -226.19 esperado -226.19) variante s=(1, 1) dir=True fl=False args=27
+op 06 revolucion corte: OK (dV real -427.44 esperado -427.47) args=20
+op 07 corte eje z [37.25,46.75]: OK (dV real -109.35 esperado -109.37) variante s=(1, 1) dir=True fl=False args=27
+op 08 corte eje z [32.25,63.25]: OK (dV real -339.12 esperado -339.18) variante s=(1, 1) dir=True fl=False args=27
+op 09 bloque eje z [66.25,69.25]: OK (dV real 3312.00 esperado 3311.98 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 10 bloque eje z [56.25,66.25]: OK (dV real 560.06 esperado 560.00 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 11 corte eje z [54.25,70.25]: OK (dV real -98.69 esperado -98.69) variante s=(1, 1) dir=True fl=False args=27
+op 12 corte eje z [65.25,70.25]: OK (dV real -848.16 esperado -848.17) variante s=(1, 1) dir=True fl=False args=27
+op 13 corte eje z [65.25,70.25]: OK (dV real -15.27 esperado -15.27) variante s=(1, 1) dir=True fl=False args=27
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-05_tolva.SLDPRT (codigo 0)
+VOL SW 10188.58 CQ 10188.38 malla 10193.28

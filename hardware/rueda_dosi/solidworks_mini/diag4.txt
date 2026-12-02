@@ -1,0 +1,12 @@
+tras boceto [('Alzado', 'RefPlane'), ('Planta', 'RefPlane'), ('Vista lateral', 'RefPlane'), ('Origen', 'OriginProfileFeature'), ('Croquis1', 'ProfileFeature')]
+sel True
+seleccionados 1
+FeatureExtrusion2 <COMObject <unknown>>
+tras extruir [('Alzado', 'RefPlane'), ('Planta', 'RefPlane'), ('Vista lateral', 'RefPlane'), ('Origen', 'OriginProfileFeature'), ('Croquis1', 'ProfileFeature'), ('Saliente-Extruir1', 'Extrusion')]
+GetFeatureCount 19
+mass2 <COMObject <unknown>>
+mass CDispatch <COMObject <unknown>>
+mass.Volume 4.8254863159139225e-06
+GetMassProperties (0.0, 0.012, 3.7067265996961003e-19, 4.8254863159139225e-06, 0.0016084954386379742, 0.004825486315913922, 3.08831124218491e-07, 1.5441556210924552e-07, 3.08831124218491e-07, 8.952094458173328e-40, -0.0, 1.2264529517212886e-39)
+GetPartBox (-0.008, 0.0, -0.008, 0.008, 0.024, 0.008)
+FIN

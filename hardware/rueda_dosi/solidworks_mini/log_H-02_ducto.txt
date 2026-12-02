@@ -1,0 +1,4 @@
+op 01 bloque eje z [0.00,51.50]: OK (dV real 3884.63 esperado 3884.63 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [0.00,51.50]: OK (dV real -1456.13 esperado -1456.13) variante s=(1, 1) dir=True fl=False args=27
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\H-02_ducto.SLDPRT (codigo 0)
+VOL SW 2428.50 CQ 2428.50 malla 2427.49

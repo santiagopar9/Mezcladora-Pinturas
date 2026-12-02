@@ -1,0 +1,5 @@
+op 01 bloque eje z [0.00,22.50]: OK (dV real 27056.25 esperado 27056.25 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 bloque eje z [22.50,31.00]: OK (dV real 173.96 esperado 173.96 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+eje EJE: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\M-03_motor_tt.SLDPRT (codigo 0)
+VOL SW 27230.21 CQ 27230.21 malla 27230.21

@@ -1,0 +1,53 @@
+{
+ "masa_total_g": 812.4,
+ "cm_mm": [
+  0.6,
+  0.7,
+  60.1
+ ],
+ "cm_altura_sobre_suelo_mm": 86.1,
+ "patas_mm": [
+  [
+   72.7,
+   88.2
+  ],
+  [
+   -112.7,
+   18.9
+  ],
+  [
+   40.0,
+   -107.1
+  ]
+ ],
+ "contorno_base_area_mm2": 41758,
+ "angulo_vuelco_peor_grados": 48.8,
+ "direccion_peor_vuelco_grados": 96,
+ "fuerza_vuelco_N_en_tope": 2.82,
+ "peso_N": 7.97,
+ "altura_tope_sobre_suelo_mm": 278.0,
+ "poste_seccion_mm2": 245.5,
+ "poste_I_flex_radial_mm4": 67871,
+ "poste_I_flex_axial_mm4": 35470,
+ "H_voladizo_mm": 252.0,
+ "flecha_radial_E_bajo_1200MPa_F1N_mm": 0.07,
+ "flecha_radial_E_bajo_1200MPa_F5N_mm": 0.33,
+ "flecha_axial_E_bajo_1200MPa_F1N_mm": 0.13,
+ "flecha_axial_E_bajo_1200MPa_F5N_mm": 0.63,
+ "flecha_radial_E_alto_2500MPa_F1N_mm": 0.03,
+ "flecha_radial_E_alto_2500MPa_F5N_mm": 0.16,
+ "flecha_axial_E_alto_2500MPa_F1N_mm": 0.06,
+ "flecha_axial_E_alto_2500MPa_F5N_mm": 0.3,
+ "momento_5N_Nmm": 1260,
+ "sigma_raiz_5N_MPa_radial": 0.65,
+ "sigma_raiz_5N_MPa_axial": 0.96,
+ "nota_sigma": "PLA impreso: resistencia a traccion tipica 40-60 MPa en XY y menor entre capas (S); usar 10 MPa como limite entre capas",
+ "union_pie_M3_tension_por_tornillo_5N_N": 157.5,
+ "union_pie_nota": "Conservador: sin aportar el espiga (spigot) ni la zapata; el limite real es el hilo en PLA/tuerca atrapada, NO medido",
+ "masa_impresa_total_g": 251.4,
+ "supuestos": {
+  "relleno_masa_efectiva": 0.4,
+  "pepitas_g_por_tolva": 6.0,
+  "densidad_PLA": 1.24
+ }
+}

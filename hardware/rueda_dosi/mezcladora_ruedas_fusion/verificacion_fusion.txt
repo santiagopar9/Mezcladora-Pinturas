@@ -1,0 +1,4 @@
+reposo                                        interferencias: ninguna
+compuertas a medias, rueda medio alveolo      interferencias: ninguna
+compuertas abiertas, rueda 13 alveolos        interferencias: ninguna
+rueda 37.5 alveolos, cerradas                 interferencias: ninguna

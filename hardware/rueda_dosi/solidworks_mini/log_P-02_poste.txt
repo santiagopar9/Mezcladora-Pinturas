@@ -1,0 +1,4 @@
+op 01 bloque eje z [0.00,80.65]: OK (dV real 4053.79 esperado 4053.79 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [0.00,80.65]: OK (dV real -1226.27 esperado -1226.27) variante s=(1, 1) dir=True fl=False args=27
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\P-02_poste.SLDPRT (codigo 0)
+VOL SW 2827.52 CQ 2827.52 malla 2826.35

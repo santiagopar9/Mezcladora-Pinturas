@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "id": "5b0b1f4e-3a7c-4d9e-8f21-6c2d9a7e1b30",
+  "author": "santiagopar9",
+  "description": {
+    "": "Pieza A: rueda dosificadora de pepitas de 4.5 mm"
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

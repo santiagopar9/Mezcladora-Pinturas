@@ -1,0 +1,6 @@
+mezclador 0 {'vaso': 0.0, 'embudo': 0.0, 'tt': 0.0, 'deck4': 0.0, 'barra': 0.0, 'decksup': 0.0}
+mezclador 45 {'vaso': 0.0, 'embudo': 0.0, 'tt': 9.24, 'deck4': 0.0, 'barra': 0.0, 'decksup': 0.0}
+mezclador 90 {'vaso': 0.0, 'embudo': 0.0, 'tt': 15.06, 'deck4': 0.0, 'barra': 0.0, 'decksup': 0.0}
+barra 0 {'vaso': 0.0, 'deck4': 0.0, 'ducto': 0.0, 'base': 0.0}
+barra -3.5 {'vaso': 0.0, 'deck4': 0.0, 'ducto': 0.0, 'base': 0.0}
+barra -7 {'vaso': 0.0, 'deck4': 0.0, 'ducto': 0.0, 'base': 0.0}

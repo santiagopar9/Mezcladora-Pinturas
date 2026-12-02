@@ -1,0 +1,10 @@
+SolidWorks conectado, version 33.5.0
+op 01 bloque eje z [0.00,51.50]: OK (dV real 3884.63 esperado 3884.63 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [0.00,51.50]: OK (dV real -1456.13 esperado -1456.13) variante s=(1, 1) dir=True fl=False args=27
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 2428.5 mm3 | CadQuery (B-rep) 2428.5 | malla (teorema de la divergencia) 2427.5
+diferencia SW-CQ: 0.000 %   masa PLA 3.01 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\H-02_ducto.SLDPRT (codigo 0)
+
+FIN

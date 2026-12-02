@@ -1,0 +1,8 @@
+vol 114610.22359311128
+ByRadius (0,0) r3.5 AddToDB -> None dV 0.0
+ByRadius (0,0) r3.5 sin AddToDB -> None dV 0.0
+CreateCircle por puntos -> None dV 0.0
+ByRadius (30,0) r3 -> objeto dV -1719.27
+poligono 32 -> None dV 0.0
+dos arcos -> None dV 0.0
+FIN

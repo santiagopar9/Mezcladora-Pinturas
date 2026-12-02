@@ -1,0 +1,10 @@
+Altura total ESTIMADA = 305,9 (modelo de referencia con R_C=38,8) + alto camara (ID 40) + 12 (compuerta y transiciones) + max(0, alto tolva (2 dosis, ID 40) - 25)
+| m (g) | pepitas por dosis (max) | camara +20 % (ml) | alto camara ID40 (mm) | alto tolva 2 dosis ID40 (mm) | altura estimada (mm) |
+|---|---|---|---|---|---|
+| 0.0075 | 680 | 54.7 | 44 | 73 | 409 |
+| 0.0100 | 510 | 41.0 | 33 | 54 | 380 |
+| 0.0125 | 408 | 32.8 | 26 | 44 | 363 |
+| 0.0200 | 255 | 20.5 | 16 | 27 | 336 |
+| 0.0300 | 170 | 13.7 | 11 | 18 | 329 |
+| 0.0400 | 127 | 10.2 | 8 | 14 | 326 |
+| 0.0500 | 102 | 8.2 | 7 | 11 | 324 |

@@ -1,0 +1,18 @@
+D_ext de diseno 4.25 mm -> volumen envolvente 40.2 mm3; a granel por pepita 67.0 mm3 (empaque 0.60)
+sensibilidad al diametro: D=4.01 -> 56.3 mm3/pepita, D=4.25 -> 67.0 mm3/pepita, D=4.50 -> 79.5 mm3/pepita
+vaso final: 14137 mm3 = 14.14 ml; util al 80 % = 169 pepitas
+
+| m por pepita (g) | pepitas para 5,00 g | camara +20 % (ml) | alto camara ID28 (mm) | alto camara ID40 (mm) | g que caben en vaso 14,1 ml (80 %) | vaso necesario (ml) | vueltas de rueda | t a 120 Hz (s) | t a 600 Hz (s) |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.0050 | 1000 | 82.0 | 133 | 65 | 0.84 | 85.4 | 25.0 | 427 | 85 |
+| 0.0075 | 667 | 54.7 | 89 | 44 | 1.27 | 56.9 | 16.7 | 284 | 57 |
+| 0.0100 | 500 | 41.0 | 67 | 33 | 1.69 | 42.7 | 12.5 | 213 | 43 |
+| 0.0125 | 400 | 32.8 | 53 | 26 | 2.11 | 34.2 | 10.0 | 171 | 34 |
+| 0.0150 | 333 | 27.3 | 44 | 22 | 2.53 | 28.5 | 8.3 | 142 | 28 |
+| 0.0200 | 250 | 20.5 | 33 | 16 | 3.38 | 21.4 | 6.2 | 107 | 21 |
+| 0.0300 | 167 | 13.7 | 22 | 11 | 5.06 | 14.2 | 4.2 | 71 | 14 |
+| 0.0400 | 125 | 10.2 | 17 | 8 | 6.75 | 10.7 | 3.1 | 53 | 11 |
+| 0.0500 | 100 | 8.2 | 13 | 7 | 8.44 | 8.5 | 2.5 | 43 | 9 |
+
+Verificacion cruzada m=0,01: 41.0 ml (formula directa) contra 41.0 ml (tabla)
+masa maxima que cabe en el vaso final = 1.69 g con m=0,01

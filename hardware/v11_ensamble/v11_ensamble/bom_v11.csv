@@ -1,0 +1,46 @@
+tipo,elemento,cant,volumen_mm3,masa_g
+Impresa PLA,abrazadera_RB_1,1,2242,1.1
+Impresa PLA,abrazadera_RB_2,1,2242,1.1
+Impresa PLA,anillo_Gout,3,1715,0.9
+Impresa PLA,canaleta,3,5006,2.5
+Impresa PLA,carcasa_aro,3,18495,9.2
+Impresa PLA,carcasa_placa,3,22436,11.1
+Impresa PLA,compuerta_placa,1,969,0.5
+Impresa PLA,cubierta_trasera,3,21995,10.9
+Impresa PLA,paleta,1,3154,1.6
+Impresa PLA,pata_1,1,8622,4.3
+Impresa PLA,pata_2,1,8622,4.3
+Impresa PLA,pata_3,1,8622,4.3
+Impresa PLA,poste,3,40900,20.3
+Impresa PLA,rueda,3,11690,5.8
+Impresa PLA,sg90_cuna,1,10798,5.4
+Impresa PLA,tambor,1,11456,5.7
+Impresa PLA,tapa,3,12452,6.2
+Impresa PLA,tapa_mezclador,1,13469,6.7
+Impresa PLA,tapa_tolva,3,3282,1.6
+Impresa PLA,vaso_mezclador,1,14017,7.0
+Comprada,Motor 28BYJ-48 (+ULN2003),3,,35 c/u (S)
+Comprada,Motor DC RB04M022 6 V,1,,40 (S)
+Comprada,Servo SG90,1,,9 (S)
+Comprada,Sensor Hall KY-003 (A3141/3144),3,,2 (S)
+Comprada,"Iman neodimio Ø12 x 1,5-2,0 (disco; bolsillo Ø12,25 x 2,2)",3,,"~1,5 (S)"
+Comprada,"Par LED IR + fototransistor (G_in 6, G_out 6)",12,,dimensiones PENDIENTES
+Comprada,ESP32 + puente H + regulador + fuente,1,,"(envolventes, tamaños tipicos NO confirmados)"
+Hoja,"Base MDF/acrilico 6 mm, contorno ajustado a la huella (255 x 233 mm, 41758 mm2)",1,243048,182.3
+Hoja,Cubierta inferior 3 mm (mismo contorno que la base),1,125192,147.7
+Comprada,Tope de goma Ø20 (opcional bajo las patas),3,,
+Tornillo,M3x14 tapa-carcasa (cabeza+arandela arriba; tuerca hundida en la cara trasera de la placa),12,,
+Tornillo,M3x6 orejas 28BYJ (cabeza+arandela detras de la oreja; tuerca hundida en la cara delantera de la placa),6,,
+Tornillo,M3x8 oreja manguito canaleta - orejeta carcasa (tuerca hundida),6,,
+Tornillo,M3x10 brida canaleta - pilar de la tapa del mezclador (tuerca cautiva lateral),6,,
+Tornillo,M3x30 cubierta trasera - boss (tuerca cautiva lateral),12,,
+Tornillo,M3x28 pie-poste (+tuerca),6,,
+Tornillo,M3x16 zapata-base (+tuerca),12,,
+Tornillo,M3x16 tambor-base (+tuerca),3,,
+Tornillo,"M3 abrazaderas RB (long. por confirmar, +tuerca)",4,,
+Tornillo,"M3 cuna SG90 (long. por confirmar, +tuerca)",2,,
+Tornillo,"M3x20 cubierta inferior - pata (pasante por toda la pata, +tuerca)",3,,
+Tornillo,M3x? pata-base (+tuerca),3,,
+Tornillo,Tuerca M3 (total) = un tornillo M3 pasante cada una,75,,
+Tornillo,Arandela M3 (Ø7) bajo cada cabeza,75,,
+Tornillo,"M2 x 6-8 autorroscante, KY-003 (2 por modulo; ES UNA EXCEPCION: M2 en PLA, no M3)",6,,

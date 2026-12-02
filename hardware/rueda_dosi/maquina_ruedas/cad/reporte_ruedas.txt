@@ -1,0 +1,39 @@
+=== 1. ensamble completo: 67 cuerpos ===
+pares con interferencia: 0
+alto total desde la mesa: 562.0 mm (limite 600)
+
+=== 2. giro de la rueda y del aspa, un alveolo completo en pasos de 1.8 grados ===
+  rueda y aspa contra carcasa, tapa, tolva, sensor y compuerta: peor solape 0.000 mm3 -> OK
+  engrane de la rueda contra pinon (perfil trapezoidal aproximado): peor solape 0.000 mm3 (engranan sin trabarse)
+
+=== 3. compuerta deslizante, de cerrada (0) a abierta (9 mm) ===
+  compuerta, brazo J y servo en 7 posiciones: peor solape 0.000 mm3 -> OK
+
+=== 4. pruebas con la pepita D4.05 ===
+  pepita en el alveolo de arriba (theta 90): contacto con la rueda 0.000 mm3 -> cabe
+  la pepita del alveolo queda 0.23 mm bajo el canto (R56.0): la compuerta cerrada pasa 0.98 mm por encima
+  una segunda pepita encima: no entra al alveolo (sobresale 3.83 mm del canto)
+  camino tubo -> cono -> ventana -> alveolo con la compuerta ABIERTA: solape 0.00 mm3 -> pasa
+  camino tubo -> cono -> ventana -> alveolo con la compuerta CERRADA: solape 19.32 mm3 -> bloqueado
+  pepita del alveolo de abajo (theta -90) cae por la boquilla y el tubo del sensor: solape 0.000 -> pasa
+  haz IR cruza el eje del tubo del sensor: 1.571 mm3 (>0 = cruza)
+  modulo R: de la salida del sensor (z 315.5) cae libre al embudo: si
+  modulo G: de la salida del sensor (z 315.5) cae libre al embudo: si
+  modulo B: de la salida del sensor (z 315.5) cae libre al embudo: si
+  pico del embudo -> vaso de mezcla: libre
+
+=== 5. manguera ===
+  pendiente minima entre puntos de la manguera: 11.5 grados (las esferas de vidrio ruedan desde unos 5 grados)
+  la manguera termina 10 mm dentro del vaso comercial (borde a 80 mm)
+
+=== 6. piezas impresas (cama 220 x 220 x 250) ===
+  R1_rueda            112.0 x   14.5 x  111.9  vol    89250 mm3  cabe
+  R2_carcasa          126.0 x   19.5 x  154.3  vol    95372 mm3  cabe
+  R3_tapa             123.0 x    4.0 x  135.8  vol    48661 mm3  cabe
+  R4_aspa              26.0 x   10.3 x   26.0  vol     1913 mm3  cabe
+  R5_tolva             36.0 x   54.0 x   37.6  vol    16236 mm3  cabe
+  R6_compuerta         11.8 x   35.3 x   17.8  vol     1560 mm3  cabe
+  R7_tubo              16.0 x   16.0 x   70.0  vol     6158 mm3  cabe
+  F_embudo            198.0 x  207.0 x  102.0  vol    63581 mm3  cabe
+  B_base_inferior     150.0 x  150.0 x   38.5  vol   123705 mm3  cabe
+  H2_boquilla          11.4 x   12.8 x   52.5  vol     2184 mm3  cabe

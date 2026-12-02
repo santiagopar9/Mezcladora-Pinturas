@@ -1,0 +1,4 @@
+op 01 bloque eje z [0.00,60.00]: OK (dV real 230907.06 esperado 230907.06 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [2.00,61.00]: OK (dV real -198429.28 esperado -198429.28) variante s=(1, 1) dir=True fl=False args=27
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\V-01_vaso_comercial.SLDPRT (codigo 0)
+VOL SW 32477.78 CQ 32477.78 malla 32464.33

@@ -1,0 +1,41 @@
+=== 1. interferencias del ensamble (mm3, solo > 0.01) ===
+pares con interferencia: 0 (de 666 pares)
+
+=== 2a. barrido de la corredera (modulo R), phi de -36.87 a +55 grados ===
+  38 posiciones revisadas, peor solape 0.000 mm3 -> OK
+
+=== 2b. barrido de la compuerta (absoluto), phi de -23.58 a +23.58 grados ===
+  25 posiciones revisadas, peor solape 0.000 mm3 -> OK
+
+=== 2c. mezclador girando (0 a 90 grados, simetrico) contra vaso, sensores y cubierta ===
+  peor solape 0.000 mm3 -> OK
+
+=== 3. pruebas funcionales con una pepita D4.05 ===
+  pepita en el bolsillo (CARGA): contacto con la barra 0.000 mm3 -> cabe
+  pepita en el bolsillo (DESCARGA): contacto con la barra 0.000 mm3 -> cabe
+  en CARGA la cubierta tapa el bolsillo por debajo: solape 38.6 mm3 -> tapado
+  en DESCARGA la pepita baja por el orificio (0.000) y el tubo del sensor (0.000) -> pasa
+  pepita del bolsillo: 0.35 mm bajo la cara de la barra; la siguiente de la fila entra solo 0.35 mm en el bolsillo (se levanta sin trabarse)
+  la fila de pepitas baja libre por techo, tubo inferior y tubo superior: solape 0.000 mm3 -> libre
+  haz IR cruza el eje del tubo del sensor: 1.571 mm3 (>0 = cruza)
+  compuerta ABIERTA: solape del camino de caida 0.000 mm3 -> pasa
+  compuerta CERRADA: solape del camino de caida 64.412 mm3 -> bloqueada
+  luz aspa-pared del vaso: 1.50 mm (0.37 pepitas): no se acuña
+
+=== 4. medidas ===
+  alto total (mesa a tope de tolvas): 416.4 mm (limite 600, ideal <= 400)
+  semiancho maximo: 75.0 mm
+  A_cubierta            140.0 x  140.0 x    7.5 mm  vol    72048 mm3  cabe en cama 180x180
+  B_base_columnas       150.0 x  150.0 x   80.0 mm  vol   134849 mm3  cabe en cama 180x180
+  C_vaso                 50.0 x   50.0 x   43.0 mm  vol    23210 mm3  cabe en cama 180x180
+  D_mezclador            41.0 x   41.0 x   33.0 mm  vol     5054 mm3  cabe en cama 180x180
+  E_tolva                18.0 x   20.0 x   12.9 mm  vol     1709 mm3  cabe en cama 180x180
+  F_corredera            43.0 x   22.8 x   23.5 mm  vol     4735 mm3  cabe en cama 180x180
+  G_sensor               11.0 x   11.0 x   22.5 mm  vol     1389 mm3  cabe en cama 180x180
+  H_cubierta_inferior    58.7 x   52.0 x   10.5 mm  vol    13873 mm3  cabe en cama 180x180
+  I_barra_compuerta      45.1 x   19.3 x   23.5 mm  vol     4889 mm3  cabe en cama 180x180
+  J_brazo                10.0 x   17.0 x    9.0 mm  vol      456 mm3  cabe en cama 180x180
+  H2_ducto               11.4 x   12.8 x   60.5 mm  vol     2238 mm3  cabe en cama 180x180
+  L_pata                 10.0 x   10.0 x  104.0 mm  vol     7930 mm3  cabe en cama 180x180
+  E2_fila_inferior        8.9 x    8.9 x  110.0 mm  vol     4722 mm3  cabe en cama 180x180
+  E3_fila_superior       20.0 x   20.0 x  120.5 mm  vol     6056 mm3  cabe en cama 180x180

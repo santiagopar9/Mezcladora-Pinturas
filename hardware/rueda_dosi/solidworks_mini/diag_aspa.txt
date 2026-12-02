@@ -1,0 +1,13 @@
+reposicionado [0.0, -0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 0.0, 0.0, 0.25812, -0.07664]
+ejes True True
+select a True select b True
+coincidente align 0 mate True err 1 mov max 0.029276924268677243
+   T0 [0.0, -0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 0.0, 0.0, 0.25812, -0.07664]
+   T1 [0.0, -0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 0.0, 0.0, 0.25812, -0.04736]
+   ultima union Coincidente37 MateCoincident
+select a True select b True
+coincidente align 1 mate True err 1 mov max 2.0
+   T0 [0.0, -0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 0.0, 0.0, 0.25812, -0.07664]
+   T1 [-0.0, -0.92422, -0.38185, -0.0, 0.38185, -0.92422, 1.0, -0.0, -0.0, 0.00663, 0.25812, -0.04736]
+   ultima union Coincidente38 MateCoincident
+FIN

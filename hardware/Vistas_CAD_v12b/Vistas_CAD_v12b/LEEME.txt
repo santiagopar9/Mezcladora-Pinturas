@@ -1,0 +1,7 @@
+Vistas del CAD v12b - Mezcladora de pinturas (v12 con los cambios del 2026-11-14)
+Cambios respecto a v12:
+ - Sin cubierta_inferior (segunda base): al final se uso una base de madera.
+ - Sin motor amarillo RB04M022 ni sus 2 abrazaderas (se usa un motor DC pequeno; falta modelarlo).
+ - Sin los 3 embudos de la tapa del mezclador (tapa: -1172 mm3, 6 mm menos de alto; los tubos de puerto y pilares siguen).
+Se conservan base impresa, 3 patas y las cajas de electronica bajo la base.
+Sin STL de ensamble en esta carpeta; se puede regenerar.

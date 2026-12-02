@@ -1,0 +1,6 @@
+una circunferencia -> <COMObject <unknown>> vol mm3 4825.486315913922
+dos circunferencias separadas -> <COMObject <unknown>> vol mm3 3769.911184307752
+dos concentricas (tubo) -> None vol mm3 0.0
+circulo con circulo hueco desplazado -> <COMObject <unknown>> vol mm3 7238.229473870883
+rectangulo con lineas -> <COMObject <unknown>> vol mm3 4800.000000000001
+FIN

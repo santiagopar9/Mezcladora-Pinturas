@@ -1,0 +1,368 @@
+[
+ {
+  "R_C": 36.0,
+  "w": 4.5,
+  "D": 4.01,
+  "carga": [
+   [
+    -1.75,
+    1.5
+   ]
+  ],
+  "descarga": [
+   [
+    -1.75,
+    2.0
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 36.0,
+  "w": 4.5,
+  "D": 4.25,
+  "carga": [
+   [
+    -1.25,
+    -0.5
+   ],
+   [
+    0.0,
+    1.25
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "asiento": false,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 36.0,
+  "w": 4.5,
+  "D": 4.5,
+  "carga": [],
+  "descarga": [],
+  "asiento": false,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.5,
+  "D": 4.01,
+  "carga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "descarga": [
+   [
+    -1.75,
+    1.75
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.5,
+  "D": 4.25,
+  "carga": [
+   [
+    -1.25,
+    -0.5
+   ],
+   [
+    0.0,
+    1.25
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "asiento": false,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.5,
+  "D": 4.5,
+  "carga": [],
+  "descarga": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "asiento": false,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.7,
+  "D": 4.01,
+  "carga": [
+   [
+    -1.75,
+    1.75
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.7,
+  "D": 4.25,
+  "carga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "descarga": [
+   [
+    -1.75,
+    1.75
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.7,
+  "D": 4.5,
+  "carga": [],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "asiento": false,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.9,
+  "D": 4.01,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -2.25,
+    2.25
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.9,
+  "D": 4.25,
+  "carga": [
+   [
+    -1.75,
+    1.75
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 38.8,
+  "w": 4.9,
+  "D": 4.5,
+  "carga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "descarga": [
+   [
+    -1.75,
+    1.75
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 40.2,
+  "w": 4.9,
+  "D": 4.01,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -2.25,
+    2.25
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 40.2,
+  "w": 4.9,
+  "D": 4.25,
+  "carga": [
+   [
+    -1.75,
+    1.75
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 40.2,
+  "w": 4.9,
+  "D": 4.5,
+  "carga": [
+   [
+    -1.5,
+    1.25
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.75
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 40.2,
+  "w": 5.1,
+  "D": 4.01,
+  "carga": [
+   [
+    -2.25,
+    2.25
+   ]
+  ],
+  "descarga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 40.2,
+  "w": 5.1,
+  "D": 4.25,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -2.25,
+    2.25
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ },
+ {
+  "R_C": 40.2,
+  "w": 5.1,
+  "D": 4.5,
+  "carga": [
+   [
+    -1.75,
+    1.5
+   ]
+  ],
+  "descarga": [
+   [
+    -1.75,
+    2.0
+   ]
+  ],
+  "asiento": true,
+  "HC": false,
+  "fuga_h": 0,
+  "fuga_c": 0
+ }
+]

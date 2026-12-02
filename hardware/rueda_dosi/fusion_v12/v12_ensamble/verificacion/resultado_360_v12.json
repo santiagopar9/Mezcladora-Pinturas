@@ -1,0 +1,15 @@
+{
+ "paso_deg": 1.5,
+ "poses": 240,
+ "interferencias": [],
+ "dist_min": {
+  "carcasa": 0.25,
+  "tapa": 0.3,
+  "motor28byj": 3.8,
+  "ky003": 1.5,
+  "iman_carcasa": 0.5
+ },
+ "iman_chip_min": 1.7,
+ "eje_vs_rueda_vol": 0.0,
+ "tiempo_s": 53.1
+}

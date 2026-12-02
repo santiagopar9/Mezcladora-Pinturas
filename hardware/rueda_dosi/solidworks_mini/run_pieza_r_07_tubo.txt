@@ -1,0 +1,10 @@
+SolidWorks conectado, version 33.5.0
+op 01 bloque eje z [0.00,24.00]: OK (dV real 4825.49 esperado 4825.49 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 02 corte eje z [0.00,24.00]: OK (dV real -2714.34 esperado -2714.34) variante s=(1, 1) dir=True fl=False args=27
+----------------------------------------------------------------------
+VOLUMEN SolidWorks 2111.2 mm3 | CadQuery (B-rep) 2111.2 | malla (teorema de la divergencia) 2110.3
+diferencia SW-CQ: 0.000 %   masa PLA 2.62 g (a 1.24 g/cm3)
+Compara tambien en Evaluar > Propiedades fisicas.
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-07_tubo.SLDPRT (codigo 0)
+
+FIN

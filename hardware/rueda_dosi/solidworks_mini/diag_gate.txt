@@ -1,0 +1,7 @@
+ok True base 0.0 uniones ['Eje_Ang_J_barra', 'Axial_Ang_J_barra', 'Ang_J_barra', 'Plano_Dist_compuerta_1_a', 'Plano_Dist_compuerta_1_b', 'Dist_compuerta_1']
+carcasa_1 [-0.86603, 0.0, -0.5, 0.0, 1.0, 0.0, 0.5, 0.0, -0.86603, -0.05369, 0.2179, 0.031, 1.0, 0.0, 0.0, 0.0]
+gate ini [-0.86603, 0.0, -0.5, 0.0, 1.0, 0.0, 0.5, 0.0, -0.86603, -0.05369, 0.2179, 0.031, 1.0, 0.0, 0.0, 0.0]
+dim 0.002 leida 0.002 delta t [-1.0, 0.0, 1.7321] rot igual True
+dim -0.002 leida 0.002 delta t [-1.0, 0.0, 1.7321] rot igual True
+dim 0.004 leida 0.004 delta t [-2.0, 0.0, 3.4641] rot igual True
+dim 0.0 leida 0.0 delta t [0.0, 0.0, 0.0] rot igual True

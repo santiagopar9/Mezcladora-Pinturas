@@ -1,0 +1,24 @@
+== A. Pared minima entre alveolos ==
+| R_C (mm) | paso en R_C (mm) | pared con w=4.5 | pared con w=4.7 | pared con w=4.9 | pared con w=5.1 |
+|---|---|---|---|---|---|
+| 36.0 | 5.655 | 1.155 (< 1,2) | 0.955 (< 1,2) | 0.755 (< 1,2) | 0.555 (< 1,2) |
+| 38.8 | 6.095 | 1.595 (ok) | 1.395 (ok) | 1.195 (< 1,2) | 0.995 (< 1,2) |
+| 40.2 | 6.315 | 1.815 (ok) | 1.615 (ok) | 1.415 (ok) | 1.215 (ok) |
+
+Radio R_C minimo para pared de 1,2 mm: w=4.5 -> 36.29 mm, w=4.7 -> 37.56 mm, w=4.9 -> 38.83 mm, w=5.1 -> 40.11 mm
+Canal maximo con pared de 1,2 mm: R_C=36.0 -> w<=4.455 mm, R_C=38.8 -> w<=4.895 mm, R_C=40.2 -> w<=5.115 mm
+
+== B. Efecto en el ensamble de referencia (arquitectura anterior) ==
+R_C=36.0 w=4.5 | R_W=38.35 Z_P=27 dist=42.80 R_aspa=4.15 | placa R=44.35 | luz vecino=18.69 luz centro=17.65 | altura=300.3 | rueda 38171 mm3 (47.3 g PLA) | interf=0 (10 s)
+R_C=38.8 w=4.9 | R_W=41.15 Z_P=34 dist=45.60 R_aspa=4.15 | placa R=47.15 | luz vecino=13.09 luz centro=14.85 | altura=305.9 | rueda 41801 mm3 (51.8 g PLA) | interf=0 (10 s)
+R_C=40.2 w=5.1 | R_W=42.55 Z_P=38 dist=47.20 R_aspa=4.35 | placa R=48.55 | luz vecino=10.29 luz centro=13.45 | altura=308.7 | rueda 43716 mm3 (54.2 g PLA) | interf=6 (10 s)
+   INTERF ('carcasa_0', 'tubo_0', 9.94)
+   INTERF ('tapa_0', 'tubo_0', 0.6)
+   INTERF ('carcasa_1', 'tubo_1', 9.94)
+   INTERF ('tapa_1', 'tubo_1', 0.6)
+   INTERF ('carcasa_2', 'tubo_2', 9.94)
+   INTERF ('tapa_2', 'tubo_2', 0.6)
+
+real	0m32.476s
+user	0m38.859s
+sys	0m1.500s

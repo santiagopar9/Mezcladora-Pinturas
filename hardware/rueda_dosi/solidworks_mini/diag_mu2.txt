@@ -1,0 +1,9 @@
+comp0 D-01_mezclador-1
+t CDispatch [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, -0.01425, 0.0, 1.0, 0.0, 0.0, 0.0]
+put ArrayData OK -> [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.1, 0.2, 0.3, 1.0, 0.0, 0.0, 0.0]
+put Transform2 OK -> [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.1, 0.2, 0.3, 1.0, 0.0, 0.0, 0.0]
+early FALLO TypeError('This COM object can not automate the makepy process - please run makepy manually for this object')
+dir(mu) ['_ApplyTypes_', '_FlagAsMethod', '_LazyAddAttr_', '_NewEnum', '_Release_', '_UpdateWithITypeInfo_', '__AttrToID__', '__LazyMap__', '__bool__', '__call__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattr__']
+DISPID CreateTransform 1
+Invoke FALLO TypeError("'int' object is not subscriptable")
+FIN

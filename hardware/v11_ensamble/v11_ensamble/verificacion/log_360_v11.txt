@@ -1,0 +1,1 @@
+ok 240 poses 0 interferencias {'carcasa': 0.25, 'tapa': 0.3, 'motor28byj': 3.8, 'ky003': 1.5, 'iman_carcasa': 0.5} 1.7 93.5 s

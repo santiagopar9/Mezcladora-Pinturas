@@ -1,0 +1,406 @@
+[
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.5,
+  "D": 4.01,
+  "profundidad": 4.5,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.5,
+  "D": 4.25,
+  "profundidad": 4.5,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.5,
+  "D": 4.5,
+  "profundidad": 4.5,
+  "cabe": false,
+  "carga": [],
+  "descarga": [],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.7,
+  "D": 4.01,
+  "profundidad": 4.600000000000001,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.7,
+  "D": 4.25,
+  "profundidad": 4.600000000000001,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.7,
+  "D": 4.5,
+  "profundidad": 4.600000000000001,
+  "cabe": false,
+  "carga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.9,
+  "D": 4.01,
+  "profundidad": 4.700000000000003,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.5,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.9,
+  "D": 4.25,
+  "profundidad": 4.700000000000003,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 4.9,
+  "D": 4.5,
+  "profundidad": 4.700000000000003,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 5.1,
+  "D": 4.01,
+  "profundidad": 4.799999999999997,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 5.1,
+  "D": 4.25,
+  "profundidad": 4.799999999999997,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "A",
+  "R_C": 38.8,
+  "w": 5.1,
+  "D": 4.5,
+  "profundidad": 4.799999999999997,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "B",
+  "R_C": 40.2,
+  "w": 4.9,
+  "D": 4.01,
+  "profundidad": 4.6000000000000085,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "B",
+  "R_C": 40.2,
+  "w": 4.9,
+  "D": 4.25,
+  "profundidad": 4.6000000000000085,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "B",
+  "R_C": 40.2,
+  "w": 4.9,
+  "D": 4.5,
+  "profundidad": 4.6000000000000085,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "B",
+  "R_C": 40.2,
+  "w": 5.1,
+  "D": 4.01,
+  "profundidad": 4.700000000000003,
+  "cabe": true,
+  "carga": [
+   [
+    -3.0,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "B",
+  "R_C": 40.2,
+  "w": 5.1,
+  "D": 4.25,
+  "profundidad": 4.700000000000003,
+  "cabe": true,
+  "carga": [
+   [
+    -2.5,
+    2.5
+   ]
+  ],
+  "descarga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ },
+ {
+  "carcasa": "B",
+  "R_C": 40.2,
+  "w": 5.1,
+  "D": 4.5,
+  "profundidad": 4.700000000000003,
+  "cabe": true,
+  "carga": [
+   [
+    -2.0,
+    2.0
+   ]
+  ],
+  "descarga": [
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "fuga_HC": false,
+  "fuera_h": 0,
+  "fuera_c": 0
+ }
+]

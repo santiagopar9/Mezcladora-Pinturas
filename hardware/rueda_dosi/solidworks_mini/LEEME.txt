@@ -1,0 +1,42 @@
+MEZCLADORA DE PEPITAS - VERSION MINI (300.1 mm de alto) - SOLIDWORKS 2025
+=========================================================================
+Contenido
+  sw_base.py                     libreria comun (mm -> m, extrusiones, revoluciones, ejes, guardado)
+  pieza_<grupo>_<NN>_<nombre>.py un script por pieza; cada uno guarda piezas\<GRUPO>-<NN>_<nombre>.SLDPRT
+  ensamble_mezcladora.py         ensamble funcional (inserta 53 componentes, uniones, calibracion, animacion)
+  ensamble_datos.json            poses y parametros que lee el ensamble
+  orden_piezas.txt, volumenes.txt  orden de ejecucion y volumenes (CadQuery vs malla) + masa en PLA 1.24 g/cm3
+  piezas\                        los .SLDPRT generados y Mezcladora.SLDASM
+  log_ensamble.txt               registro de la ultima corrida del ensamble
+  vista_final.png                vista isometrica del ensamble terminado
+
+Como correr
+  1) Abrir SolidWorks (pantalla de inicio).  2) python pieza_r_01_rueda.py (y las demas, en el orden de orden_piezas.txt).
+  3) Con las piezas ya guardadas: python ensamble_mezcladora.py   (tarda ~6 min: inserta 53 componentes y crea uniones)
+  4) Para mezclar por color, en una consola Python: exec(open('ensamble_mezcladora.py', encoding='utf-8').read()); mezclar(R, G, B)
+     (R, G, B en porcentaje; reparte 50 pepitas por mayor resto; compuertas -> rueda 9 grados/pepita -> mezclador 3 vueltas -> barra de salida).
+
+Cambios del rediseno (pepita 4.05 mm)
+  Alto total 300.1 mm (antes mucho mayor). N_ALV = 40 alveolos, rueda R36, engranes modulo 0.8 (Z 80/27),
+  sensor y boquilla D6.8 (D6.0 quedaba tangente a la carcasa y SolidWorks rechazaba el corte).
+  Vaso comercial: altura 60 mm SUPUESTA -> medir el vaso real y corregir H_CUP.
+
+Que se probo en SolidWorks (SW 2025, corrida real)
+  - 23 piezas se generan sin error y sus volumenes coinciden con el modelo de referencia (ver volumenes.txt).
+  - Ensamble: 53/53 componentes insertados y con la transformacion leida igual a la esperada; 38 fijos.
+  - 15/15 moviles con uniones reales (eje + posicion axial + angulo/distancia con nombre) y movimiento medido
+    igual a la ley de diseno (rueda, aspa, compuerta, brazo del servo, mezclador, barra, brazo de la barra).
+  - mezclar(50, 30, 20) -> (25, 15, 10) pepitas: la animacion corrio completa sin errores.
+  Hallazgo: SolidWorks guarda la rotacion de cada componente transpuesta (vector fila); ya esta corregido en el script.
+
+Que NO se probo / limites
+  - No hay fisica de pepitas (caida, atascos, rebotes): la animacion es cinematica, no dinamica.
+  - No hay firmware de los NEMA 17 ni de los servos; los angulos/carreras (servo compuerta +-26.7 grados, carrera 9 mm;
+    servo barra +-20.5 grados, carrera 7 mm) son de diseno y no se han validado con hardware.
+  - Perfil de dientes de engranes aproximado (trapezoidal); revisar antes de imprimir si se exige evolvente.
+  - Los modelos de motores, servos y vaso comercial son envolventes (no el modelo real del fabricante).
+  - Se sugiere un valor de la dimension de un angulo de union solo entre 0 y 360 grados (el script ya lo envuelve).
+
+PLA (FDM) - recomendaciones (A VERIFICAR, no medidas sobre las piezas)
+  Holgura de agujeros +0.1 a +0.2 mm; paredes >= 1.2 mm; imprimir la rueda y la carcasa con la cara plana sobre la cama.
+  Antes de imprimir todo, imprimir solo la rueda y probar que una pepita de 4.05 mm entra y sale del alveolo sin trabarse.

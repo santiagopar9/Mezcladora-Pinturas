@@ -1,0 +1,29 @@
+# Carpeta privada
+_no_publicar/
+_sin_asignar/
+# Comprimidos y respaldos (los entregables se publican como Release)
+*.zip
+*.ZIP
+*.7z
+*.tgz
+# Caches, bloqueos de SolidWorks y configuracion personal
+*.pyc
+__pycache__/
+~$*
+*.workspace
+*.pdsbak
+.claude/
+.vscode/
+CLAUDE.md
+
+push_log.txt
+SUBIR_A_GITHUB.bat
+
+# Informes y entregas: solo locales
+simulacion/Ecomoda_Mezcladora_Pinturas/ecomoda_mezcladora/entregables/
+simulacion/Ecomoda_Mezcladora_Pinturas/ecomoda_mezcladora/05_informe/
+push_log.txt
+SUBIR_A_GITHUB.bat
+limpiar.ps1
+LIMPIAR_*.bat
+limpieza_*.txt

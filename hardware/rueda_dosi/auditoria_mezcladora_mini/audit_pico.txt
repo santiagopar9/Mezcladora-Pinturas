@@ -1,0 +1,4 @@
+fondo interior z=3.00, tope mezclador z=20.50, aspas z=4.50..20.50, pico: fondo z=22.00 r_int=6.00, borde vaso z=23.00
+hueco vertical pico -> tope del mezclador = 1.50 mm
+pepita D4.01: altura minima alcanzable del centro desde el pico = 22.60 (centro sobre el fondo seria 5.00) -> BLOQUEADA en el pico
+pepita D4.05: altura minima alcanzable del centro desde el pico = 22.60 (centro sobre el fondo seria 5.03) -> BLOQUEADA en el pico

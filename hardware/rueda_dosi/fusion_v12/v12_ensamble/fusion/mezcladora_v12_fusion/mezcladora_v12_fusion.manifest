@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "Santiago",
+  "description": {"": "Mezcladora de pinturas v12: importa las 60 piezas STEP en su posicion de montaje y las mueve (ruedas, compuerta SG90, paleta) sin joints"},
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "version": "1.0.0"
+}

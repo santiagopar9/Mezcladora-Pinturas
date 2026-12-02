@@ -1,0 +1,497 @@
+{
+ "pep_D_calibre": {
+  "valor": 4.01,
+  "unidad": "mm",
+  "estado": "M",
+  "nota": "una sola pepita con calibrador; no es maximo ni promedio"
+ },
+ "pep_D_fila20": {
+  "valor": 4.25,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "fila de 20 = cerca de 85 mm (aprox.) / 20; incluye holgura de la fila, no es diametro"
+ },
+ "pep_L_ensartada": {
+  "valor": 3.8,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "20 ensartadas = cerca de 76 mm (aprox.) / 20; longitud proyectada, no diametro"
+ },
+ "pep_D_ext": {
+  "valor": 4.25,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "DIAMETRO EXTERIOR DE DISENO: el mayor de los valores disponibles. Sustituir por el MAXIMO medido"
+ },
+ "pep_t": {
+  "valor": 3.8,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "espesor de la pepita (a lo largo del agujero); sustituir por medida"
+ },
+ "pep_d_agujero": {
+  "valor": 1.5,
+  "unidad": "mm",
+  "estado": "X",
+  "nota": "diametro del agujero central: SIN MEDIR; el valor es solo marcador y no entra en ninguna cota de canal"
+ },
+ "pep_masa_lectura": {
+  "valor": 0.01,
+  "unidad": "g",
+  "estado": "M",
+  "nota": "una pepita; resolucion de la balanza no declarada: el valor real puede estar entre 0,005 y 0,015 g"
+ },
+ "m_R": {
+  "valor": null,
+  "unidad": "g",
+  "estado": "X",
+  "nota": "masa media de la pepita roja: pendiente (pesar 100 y dividir)"
+ },
+ "m_G": {
+  "valor": null,
+  "unidad": "g",
+  "estado": "X",
+  "nota": "masa media de la pepita verde: pendiente"
+ },
+ "m_B": {
+  "valor": null,
+  "unidad": "g",
+  "estado": "X",
+  "nota": "masa media de la pepita azul: pendiente"
+ },
+ "m_escenario": {
+  "valor": 0.01,
+  "unidad": "g",
+  "estado": "P",
+  "nota": "masa de trabajo SOLO para calcular capacidades; igual a la lectura puntual, sin validar"
+ },
+ "empaque_volumetrico": {
+  "valor": 0.6,
+  "unidad": "-",
+  "estado": "P",
+  "nota": "fraccion de volumen ocupada por pepitas sueltas (vertido); supuesto tipico de esferas"
+ },
+ "masa_objetivo": {
+  "valor": 5.0,
+  "unidad": "g",
+  "estado": "N",
+  "nota": "lote neto"
+ },
+ "masa_tol": {
+  "valor": 0.1,
+  "unidad": "g",
+  "estado": "N",
+  "nota": "+-0,10 g (2 %)"
+ },
+ "hol_press": {
+  "valor": 0.075,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "ajuste a presion"
+ },
+ "hol_movil": {
+  "valor": 0.25,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "movil / deslizante"
+ },
+ "hol_servo": {
+  "valor": 0.175,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "alojamiento de servo y rodamiento"
+ },
+ "d_M3_pasa": {
+  "valor": 3.2,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "agujero pasante M3"
+ },
+ "d_M3_rosca": {
+  "valor": 2.85,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "rosca directa M3 en PLA"
+ },
+ "material": {
+  "valor": "PLA, misma impresora/configuracion del carro",
+  "unidad": "",
+  "estado": "N",
+  "nota": "marca de la PLA no registrada"
+ },
+ "N_alv": {
+  "valor": 40,
+  "unidad": "-",
+  "estado": "N",
+  "nota": "alveolos por rueda"
+ },
+ "paso_ang": {
+  "valor": 9.0,
+  "unidad": "deg",
+  "estado": "D",
+  "nota": "9 grados por alveolo"
+ },
+ "pared_min": {
+  "valor": 1.2,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "pared minima entre alveolos (imprimible)"
+ },
+ "fondo_ciego": {
+  "valor": 1.2,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "fondo integrado de cada alveolo (cierra el escape axial)"
+ },
+ "canales_cupon": {
+  "valor": [
+   4.5,
+   4.7,
+   4.9,
+   5.1
+  ],
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "anchos de canal a probar con pepitas reales"
+ },
+ "radios_comparados": {
+  "valor": [
+   36.0,
+   38.8,
+   40.2
+  ],
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "R_C (radio del fondo del alveolo) a comparar"
+ },
+ "ancho_rueda": {
+  "valor": 6.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "espesor axial del disco de la rueda; la pepita (t) debe caber con holgura"
+ },
+ "byj_D_cuerpo": {
+  "valor": 28.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "byj_L_cuerpo": {
+  "valor": 19.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "cuerpo, sin eje"
+ },
+ "byj_eje_D": {
+  "valor": 5.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "eje, tolerancia -0,1"
+ },
+ "byj_eje_planos": {
+  "valor": 3.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "distancia entre planos del eje, tolerancia -0,1"
+ },
+ "byj_eje_L": {
+  "valor": 10.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "largo del eje +-0,5 desde el resalte"
+ },
+ "byj_planos_L": {
+  "valor": 6.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "largo de la parte con planos +-0,2"
+ },
+ "byj_resalte_D": {
+  "valor": 9.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "resalte circular alrededor del eje"
+ },
+ "byj_resalte_h": {
+  "valor": 1.5,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "byj_eje_desfase": {
+  "valor": 8.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "el eje esta 8 mm desplazado del centro del cuerpo, hacia el lado opuesto al conector"
+ },
+ "byj_orejas_sep": {
+  "valor": 35.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "entre centros de los dos agujeros, +-0,2; los agujeros estan en la linea del centro del cuerpo"
+ },
+ "byj_orejas_d": {
+  "valor": 4.2,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "agujero de oreja, +0,15"
+ },
+ "byj_orejas_R": {
+  "valor": 3.5,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "radio exterior de cada oreja"
+ },
+ "byj_conector_ancho": {
+  "valor": 14.6,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "caja del conector, +0,2"
+ },
+ "byj_conector_dist": {
+  "valor": 17.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "del centro del cuerpo al extremo de la caja del conector"
+ },
+ "byj_reduccion_nominal": {
+  "valor": 64.0,
+  "unidad": "-",
+  "estado": "N",
+  "nota": "1/64 (nominal); la reduccion real exacta NO figura en el datasheet"
+ },
+ "byj_medios_pasos_vuelta_nom": {
+  "valor": 4096,
+  "unidad": "-",
+  "estado": "N",
+  "nota": "5,625/64 grados por paso completo; 8 fases por vuelta del rotor"
+ },
+ "byj_par_nominal": {
+  "valor": 34.3,
+  "unidad": "mN*m",
+  "estado": "N",
+  "nota": "par de arranque a 120 Hz; el par con pepitas esta sin verificar"
+ },
+ "byj_pasos_vuelta_medidos": {
+  "valor": null,
+  "unidad": "-",
+  "estado": "X",
+  "nota": "contar en la unidad real"
+ },
+ "sg_cuerpo_w": {
+  "valor": 12.2,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "ancho del cuerpo (nominal tipico); medir con calibrador"
+ },
+ "sg_cuerpo_l": {
+  "valor": 22.5,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "largo del cuerpo sin orejas"
+ },
+ "sg_orejas_l": {
+  "valor": 32.5,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "largo total con orejas"
+ },
+ "sg_oreja_t": {
+  "valor": 2.5,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "espesor de las orejas"
+ },
+ "sg_h_cuerpo": {
+  "valor": 22.7,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "altura del cuerpo sin eje (hasta la cara de las orejas es ~16)"
+ },
+ "sg_orejas_d": {
+  "valor": 2.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "agujero de oreja"
+ },
+ "sg_brazo_R": {
+  "valor": 10.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "radio de la bocina usada"
+ },
+ "sg_carrera_compuerta": {
+  "valor": 9.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "carrera de la compuerta de color"
+ },
+ "sg_carrera_salida": {
+  "valor": 7.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "carrera de la compuerta de salida"
+ },
+ "ky003_w": {
+  "valor": 18.5,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "placa KY-003 (orden de diseno)"
+ },
+ "ky003_l": {
+  "valor": 15.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "ky003_t": {
+  "valor": 1.6,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "espesor de la placa; medir"
+ },
+ "ky003_chip_h": {
+  "valor": 5.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "altura del Hall 3144UA sobre la placa; medir"
+ },
+ "ky003_chip_w": {
+  "valor": 4.1,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "ancho del encapsulado; medir"
+ },
+ "ky003_pines_alto": {
+  "valor": 8.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "pines + conector; medir"
+ },
+ "iman_D": {
+  "valor": 6.0,
+  "unidad": "mm",
+  "estado": "X",
+  "nota": "imanes sin comprar; marcador"
+ },
+ "iman_t": {
+  "valor": 3.0,
+  "unidad": "mm",
+  "estado": "X",
+  "nota": "marcador"
+ },
+ "ir_led_D": {
+  "valor": 3.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "emisor/receptor IR de 3 mm para la barrera (5 mm como alternativa)"
+ },
+ "barrera_tubo_ID": {
+  "valor": 6.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "tubo de caida en el sensor de paso; > pepita + holgura"
+ },
+ "rb_L": {
+  "valor": 70.5,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "RB04M022 envolvente"
+ },
+ "rb_W": {
+  "valor": 27.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "rb_H": {
+  "valor": 23.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "rb_V": {
+  "valor": 6.0,
+  "unidad": "V",
+  "estado": "N",
+  "nota": "no alimentar a 12 V"
+ },
+ "rb_rpm_sin_carga": {
+  "valor": 240,
+  "unidad": "rpm",
+  "estado": "N",
+  "nota": "ficha aportada; torque con unidades ambiguas: sin verificar"
+ },
+ "mez_rpm": {
+  "valor": 36,
+  "unidad": "rpm",
+  "estado": "N",
+  "nota": "objetivo en el eje de salida (15 % de la velocidad sin carga)"
+ },
+ "mez_t": {
+  "valor": 5.0,
+  "unidad": "s",
+  "estado": "N",
+  "nota": ""
+ },
+ "luz_embudo_mezclador": {
+  "valor": 8.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "paso libre minimo entre pico del embudo y parte alta del mezclador"
+ },
+ "vaso_ID": {
+  "valor": 30.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "vaso final"
+ },
+ "vaso_prof": {
+  "valor": 20.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "vaso_pared": {
+  "valor": 1.5,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "vaso_fondo": {
+  "valor": 2.0,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": ""
+ },
+ "H_objetivo": {
+  "valor": 300.1,
+  "unidad": "mm",
+  "estado": "N",
+  "nota": "altura total maxima de referencia; si no cabe se presenta alternativa mas alta"
+ },
+ "margen_camara": {
+  "valor": 0.2,
+  "unidad": "-",
+  "estado": "N",
+  "nota": "capacidad volumetrica extra sobre el maximo conteo"
+ },
+ "camara_ID": {
+  "valor": 28.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "diametro interior de la camara cilindrica; se ajusta al espacio del modulo"
+ },
+ "camara_salida_D": {
+  "valor": 12.0,
+  "unidad": "mm",
+  "estado": "P",
+  "nota": "orificio de salida de la camara (aprox. 3 diametros de pepita)"
+ },
+ "deposito_dosis": {
+  "valor": 2.0,
+  "unidad": "-",
+  "estado": "P",
+  "nota": "dosis de color puro que guarda la tolva sobre la rueda; no definido en la orden"
+ }
+}

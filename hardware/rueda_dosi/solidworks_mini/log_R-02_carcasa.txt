@@ -1,0 +1,21 @@
+op 01 bloque eje y [-16.00,-12.00]: OK (dV real 24605.74 esperado 24605.74 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 02 bloque eje y [-16.00,-12.00]: OK (dV real 1011.90 esperado 1011.90 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 03 bloque eje y [-12.00,3.50]: OK (dV real 88992.58 esperado 88992.58 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 04 bloque eje y [-12.00,3.50]: OK (dV real 4541.13 esperado 4541.13 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 05 bloque eje x [24.00,44.00]: OK (dV real 10400.32 esperado 10400.32 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=False args=23
+op 06 corte eje y [-12.00,4.50]: OK (dV real -73118.11 esperado -73118.11) variante s=(1, 1) dir=False fl=False args=27
+op 07 corte eje y [-12.00,-2.70]: OK (dV real -3189.53 esperado -3189.53) variante s=(1, 1) dir=False fl=False args=27
+op 08 corte eje y [-3.50,4.50]: OK (dV real -441.15 esperado -441.15) variante s=(1, 1) dir=False fl=False args=27
+op 09 corte eje y [-17.00,-11.00]: OK (dV real -1590.43 esperado -1590.43) variante s=(1, 1) dir=False fl=False args=27
+op 10 corte eje y [-17.00,-11.00]: OK (dV real -160.85 esperado -160.85) variante s=(1, 1) dir=False fl=False args=27
+op 11 bloque eje z [-46.25,-41.75]: OK (dV real 497.51 esperado 497.51 | caja dif max 0.00 mm) variante s=(1, 1) dir=False fl=True args=23
+op 12 corte eje x [-4.50,4.50]: OK (dV real -315.71 esperado -315.71) variante s=(1, 1) dir=True fl=True args=27
+op 13 corte eje z [-47.25,-32.25]: OK (dV real -273.87 esperado -272.96) variante s=(1, 1) dir=True fl=True args=27
+op 14 corte eje x [-7.30,5.10]: OK (dV real -43.73 esperado -43.77) variante s=(1, 1) dir=True fl=True args=27
+op 15 corte eje y [-4.50,4.50]: OK (dV real -235.62 esperado -235.63) variante s=(1, 1) dir=False fl=False args=27
+op 16 corte eje z [32.25,46.25]: OK (dV real -40.94 esperado -40.96) variante s=(1, 1) dir=True fl=False args=27
+op 17 corte eje z [-59.25,-34.75]: OK (dV real -378.00 esperado -377.98) variante s=(1, 1) dir=True fl=True args=27
+eje EJE: OK (RefAxis)
+eje EJE_ASPA: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-02_carcasa.SLDPRT (codigo 0)
+VOL SW 50261.23 CQ 50262.09 malla 50247.73

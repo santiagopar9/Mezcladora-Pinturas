@@ -1,0 +1,21 @@
+Piezas impresas (PLA 0.2 mm, 4 perimetros, 30 % relleno). Los STL ya vienen orientados.
+
+P01_rueda              x3   100.0 x   99.9 x   14.5 mm     35.3 cm3  cara de la rueda en la cama, cubo arriba
+P02_carcasa_trasera    x3   106.1 x   14.8 x  117.4 mm     37.5 cm3  pie en la cama; soporte dentro del aro
+P03_tapa_delantera     x3   106.0 x  115.5 x    3.0 mm     27.2 cm3  plana
+P04_engrane_rueda      x3    84.0 x   84.0 x    5.0 mm     26.0 cm3  plano
+P05_aspa               x3    38.0 x   38.0 x   24.8 mm      5.8 cm3  pinon en la cama, punta arriba
+P06_boca_compuerta     x3    48.0 x   18.0 x   25.5 mm      9.0 cm3  base en la cama; puentes en la ranura
+P07_bandera            x4    26.0 x   10.0 x    1.2 mm      0.2 cm3  plana
+P08a_tubo_fila         x3     8.9 x    8.9 x   95.0 mm      4.1 cm3  vertical
+P08b_tubo_fila         x3    20.1 x   20.0 x  107.5 mm      5.5 cm3  vertical, embudo arriba
+P09_torre              x3    52.0 x   26.0 x   67.0 mm     49.0 cm3  pie en la cama; soporte en los alojamientos
+P10_soporte_motor      x3    60.0 x   50.0 x   76.2 mm     27.5 cm3  pie en la cama
+P11_canal              x3    16.0 x   58.7 x   40.6 mm      1.8 cm3  con soporte
+P12_embudo             x1   121.1 x  129.3 x   83.3 mm     21.8 cm3  pico abajo, con soporte de arbol
+P13_vaso               x1    64.0 x   64.0 x   64.0 mm     35.8 cm3  fondo en la cama
+P14_mezclador          x1    43.8 x   50.6 x   27.5 mm      4.0 cm3  cubo en la cama
+P15_soporte_vaso       x1    82.0 x   77.5 x  138.0 mm     49.7 cm3  patas en la cama
+P16_compuerta_vaso     x1    20.0 x   43.0 x   25.6 mm      7.0 cm3  repisa en la cama, boquilla arriba
+P17_cuna_motor         x1    28.0 x   73.0 x  111.5 mm     69.1 cm3  en la cama
+P18_escuadra           x4    25.0 x   20.0 x   30.0 mm      4.4 cm3  en la cama

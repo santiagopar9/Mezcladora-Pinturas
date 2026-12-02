@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "Santiago",
+  "description": { "": "Portaiman parametrico v8 (IMAN_D, IMAN_T)" },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

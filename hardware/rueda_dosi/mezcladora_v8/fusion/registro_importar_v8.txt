@@ -1,0 +1,6 @@
+STEP encontrados: 61 en C:\Users\Santiago\Downloads\rueda_dosi\mezcladora_v8\cad\partes_step_v8
+componentes: 61, fallos: 0, tiempo 208.8 s
+cuerpos: 67  volumen total: 1622028.2 mm3 (CAD: 1622028.7 mm3 en 61 piezas)
+caja envolvente (mm): x -140.02..140.02  y -140.02..140.02  z -26.02..278.12
+altura total (z max - z min) = 304.14 mm (CAD: 304.1 mm)
+exportado: C:\Users\Santiago\Downloads\rueda_dosi\mezcladora_v8\fusion\mezcladora_v8.f3d

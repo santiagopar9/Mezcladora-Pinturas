@@ -1,0 +1,3 @@
+op 01 revolucion bloque: OK (dV real 45085.84 esperado 45085.84 | caja dif max 0.00 mm) args=20
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\E-01_embudo.SLDPRT (codigo 0)
+VOL SW 45085.84 CQ 45085.84 malla 45076.86

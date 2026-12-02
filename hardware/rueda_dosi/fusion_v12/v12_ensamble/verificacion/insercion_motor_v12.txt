@@ -1,0 +1,1 @@
+max interseccion 0.0 mm3; pasos con choque: []

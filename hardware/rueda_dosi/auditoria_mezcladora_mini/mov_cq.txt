@@ -1,0 +1,16 @@
+0 {}
+1 {}
+2 {}
+3 {'rueda-nema': 0.06}
+4.5 {'rueda-nema': 0.3}
+9 {'rueda-nema': 1.29}
+13.5 {'rueda-nema': 2.43}
+22.5 {'rueda-nema': 4.68}
+45 {'rueda-nema': 9.54}
+90 {'rueda-nema': 12.35}
+180 {'rueda-nema': 12.35}
+270 {'rueda-nema': 12.35}
+peor {'rueda-aspa': 0, 'rueda-carcasa': 0, 'rueda-tapa': 0, 'rueda-tolva': 0, 'rueda-nema': 12.35, 'aspa-carcasa': 0, 'aspa-tapa': 0, 'aspa-tolva': 0}
+compuerta +0.0 {'rueda': 0.0, 'carcasa': 0.0, 'tapa': 0.0, 'tolva': 0.0, 'brazoJ': 0.0}
+compuerta +4.5 {'rueda': 0.0, 'carcasa': 0.0, 'tapa': 0.0, 'tolva': 0.0, 'brazoJ': 0.0}
+compuerta +9.0 {'rueda': 0.0, 'carcasa': 0.0, 'tapa': 0.0, 'tolva': 0.0, 'brazoJ': 0.0}

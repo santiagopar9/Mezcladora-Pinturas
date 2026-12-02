@@ -1,0 +1,13 @@
+planos ['Alzado', 'Planta', 'Vista lateral'] ['RefPlane', 'RefPlane', 'RefPlane']
+Select2 planta True
+InsertSketch None
+circulo <COMObject <unknown>>
+circulo2 <COMObject <unknown>>
+cerrar None
+arbol [('Comentarios', 'CommentsFolder'), ('Favoritos', 'FavoriteFolder'), ('Historial', 'HistoryFolder'), ('Conjuntos de selecciones', 'SelectionSetFolder'), ('Sensores', 'SensorFolder'), ('Cuaderno de diseño', 'DocsFolder'), ('Anotaciones', 'DetailCabinet'), ('Conjuntos de superficies', 'SurfaceBodyFolder'), ('Sólidos', 'SolidBodyFolder'), ('Luces y cámaras', 'EnvFolder'), ('Marcas', 'InkMarkupFolder'), ('Ecuaciones', 'EqnFolder'), ('Material <sin especificar>', 'MaterialFolder'), ('Alzado', 'RefPlane'), ('Planta', 'RefPlane'), ('Vista lateral', 'RefPlane'), ('Origen', 'OriginProfileFeature'), ('Croquis1', 'ProfileFeature')]
+sketch <COMObject <unknown>> Croquis1
+select sketch True
+FeatureExtrusion2 None args 23
+vol 0.0
+caja [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+FIN

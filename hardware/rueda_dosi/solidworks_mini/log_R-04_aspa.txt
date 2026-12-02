@@ -1,0 +1,8 @@
+op 01 bloque eje y [-7.50,-3.50]: OK (dV real 1422.57 esperado 1422.57 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 02 bloque eje y [-3.50,-2.80]: OK (dV real 19.79 esperado 19.79 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 03 bloque eje y [-2.80,2.80]: OK (dV real 118.93 esperado 118.93 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 04 bloque eje y [-2.80,2.80]: OK (dV real 60.63 esperado 60.63 | caja dif max 0.00 mm) variante s=(1, 1) dir=True fl=False args=23
+op 05 corte eje y [-20.00,10.00]: OK (dV real -88.10 esperado -88.10) variante s=(1, 1) dir=False fl=False args=27
+eje EJE: OK (RefAxis)
+guardado C:\Users\Santiago\Downloads\rueda_dosi\solidworks_mini\piezas\R-04_aspa.SLDPRT (codigo 0)
+VOL SW 1533.83 CQ 1533.83 malla 1533.83

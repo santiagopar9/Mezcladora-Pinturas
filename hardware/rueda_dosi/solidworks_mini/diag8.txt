@@ -1,0 +1,21 @@
+--- tras op 3 vol 114610.22 cuerpos?
+circulo r3.5 (0,0) scope -> None dV 0.0
+circulo r3.5 (0,0) sin scope -> None dV 0.0
+circulo r3.0 (0.5,0.5) -> None dV 0.0
+rect +-3 -> objeto dV -3075.47
+--- tras op 6 vol 56433.55 cuerpos?
+circulo r3.5 (0,0) scope -> None dV 0.0
+circulo r3.5 (0,0) sin scope -> None dV 0.0
+circulo r3.0 (0.5,0.5) -> None dV 0.0
+rect +-3 -> objeto dV -305.69
+--- tras op 11 vol 51549.1 cuerpos?
+circulo r3.5 (0,0) scope -> None dV 0.0
+circulo r3.5 (0,0) sin scope -> None dV 0.0
+circulo r3.0 (0.5,0.5) -> None dV 0.0
+rect +-3 -> objeto dV -432.29
+--- tras op 12 vol 51233.39 cuerpos?
+circulo r3.5 (0,0) scope -> None dV 0.0
+circulo r3.5 (0,0) sin scope -> None dV 0.0
+circulo r3.0 (0.5,0.5) -> None dV 0.0
+rect +-3 -> objeto dV -271.39
+FIN

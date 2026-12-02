@@ -1,0 +1,21 @@
+op 1 True
+op 2 True
+op 3 True
+op 4 True
+op 5 True
+op 6 True
+op 7 True
+op 8 True
+op 9 True
+op 10 True
+op 11 True
+op 12 True
+op13 z -47.25 -32.25 [[('c', 0, 0, 3.5)]]
+ciega 0.06 sentido normal -> None dV 0.0
+ciega 0.06 sentido inverso -> None dV 0.0
+dos sentidos 0.06 -> None dV 0.0
+a traves de todo (T1=1) -> None dV 0.0
+offset 47.25 d=F f=T prof 15 -> None dV 0.0
+offset 47.25 d=F f=T prof 15 NormalCut -> None dV 0.0
+offset 41 d=F f=T prof 10 -> None dV 0.0
+FIN

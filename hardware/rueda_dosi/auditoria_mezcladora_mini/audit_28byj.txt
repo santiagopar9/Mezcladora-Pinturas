@@ -1,0 +1,6 @@
+cuerpo abajo (-z)            envolvente local x[-21.0,21.0] y[-35.0,-6.0] z[-6.0,25.0] -> interferencias: [('mod0', 'rueda_0', 4.8), ('mod1', 'rueda_1', 4.8), ('mod2', 'rueda_2', 4.8)]
+cuerpo arriba (+z)           envolvente local x[-21.0,21.0] y[-35.0,-6.0] z[-25.0,6.0] -> interferencias: [('mod0', 'rueda_0', 4.8), ('mod1', 'rueda_1', 4.8), ('mod2', 'rueda_2', 4.8)]
+cuerpo hacia afuera (+x)     envolvente local x[-6.0,25.0] y[-35.0,-6.0] z[-21.0,21.0] -> interferencias: [('mod0', 'rueda_0', 4.8), ('mod1', 'rueda_1', 4.8), ('mod2', 'rueda_2', 4.8)]
+cuerpo hacia el centro (-x)  envolvente local x[-25.0,6.0] y[-35.0,-6.0] z[-21.0,21.0] -> interferencias: [('mod0', 'rueda_0', 4.8), ('mod1', 'rueda_1', 4.8), ('mod2', 'rueda_2', 4.8)]
+punta del eje en y=-6.0; cubo de la rueda y -11.5..-7.5; agujero de la rueda y -12..4; prisionero en y=-9.5; engrane -7.5..-3; disco -3..3
+enganche eje-cubo: 5.5 mm (de y=-11.5 a la punta); tramo con planos: los ultimos 6 mm (y -12.0..-6.0)
